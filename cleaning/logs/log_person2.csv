@@ -1,0 +1,9 @@
+issue,action,rows_affected,justification
+Initial station ID count,Counted distinct station IDs,0,Found 2277 distinct IDs before cleaning
+IDs with one decimal digit,Appended a trailing zero,36200,Standardize station ID formatting
+Unwanted spaces and trailing underscores,Removed spaces and trailing underscores,159,Remove formatting artifacts from station IDs
+Double spaces in station names,Replaced repeated spaces with a single space,3582,Standardize station name spacing
+Multiple station name spellings,Standardized names by station ID,1447,Use one consistent name per station ID
+Station ID collision check,Checked original-to-new ID mapping,0,Found 94 potential collisions
+Collision verification,Compared original station names and median coordinates,0,94 potential collisions; 0 ID pairs flagged for further review
+Final station ID count,Compared before and after cleaning,0,"Before: 2277, After: 2183"
