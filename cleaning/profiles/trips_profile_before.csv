@@ -1,0 +1,14 @@
+column,type,missing,missing_%,unique
+ride_id,object,0,0.0,2124475
+rideable_type,object,0,0.0,2
+started_at,object,0,0.0,2122967
+ended_at,object,0,0.0,2122828
+start_station_name,object,564,0.03,2154
+start_station_id,string,564,0.03,2246
+end_station_name,object,3975,0.19,2185
+end_station_id,string,4322,0.2,2227
+start_lat,float64,564,0.03,2141
+start_lng,float64,564,0.03,2136
+end_lat,float64,4310,0.2,2179
+end_lng,float64,4310,0.2,2175
+member_casual,object,0,0.0,2

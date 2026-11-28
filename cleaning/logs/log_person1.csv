@@ -1,0 +1,6 @@
+issue,action,rows_affected,justification
+Trips starting in December 2024,Removed rows,207,The dataset covers January 2025; December trips are outside the selected period.
+Trips longer than 24 hours,Removed rows,268,Extreme trip durations may result from bikes not being returned or system errors and could distort duration analysis.
+Coordinates outside the New York area,Set invalid coordinate pairs to missing; kept trips,7,"Invalid locations could distort geographical analysis, while the trips themselves remain valid."
+Time columns needed for analysis,"Added start_hour, start_weekday, start_date",2124000,"Derived from started_at, which is already New York local time; used for demand-by-time analysis"
+Short round trips,Flagged in short_round_trip; no rows removed,4631,Trips under 2 minutes with the same start and end station were kept because they may be valid rentals.

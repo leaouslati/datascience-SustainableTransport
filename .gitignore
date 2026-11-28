@@ -1,0 +1,6 @@
+# large trips data (download with the script, not stored in Git)
+data/raw/citibike_january_2025/*
+!data/raw/citibike_january_2025/.gitkeep
+data/clean/trips/*
+!data/clean/trips/.gitkeep
+*.zip
