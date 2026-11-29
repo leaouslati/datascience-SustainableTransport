@@ -1,2 +1,6 @@
 metric,before,after,difference
 Distinct station IDs,2277,2183,-94
+IDs with one decimal digit,96,0,-96
+IDs with spaces or trailing underscore,2,0,-2
+IDs with more than one name,4,0,-4
+Rows with double-space names,3582,0,-3582

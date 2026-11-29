@@ -1,5 +1,5 @@
 metric,value
-Distinct trip station IDs,2183.0
-Matched IDs,2117.0
-Unmatched IDs,66.0
+Distinct trip station IDs,2183
+Matched IDs,2117
+Unmatched IDs,66
 Match percentage,96.98

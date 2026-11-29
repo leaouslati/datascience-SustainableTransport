@@ -4,3 +4,4 @@ data/raw/citibike_january_2025/*
 data/clean/trips/*
 !data/clean/trips/.gitkeep
 *.zip
+data/clean/snapshots/station_status_clean.json

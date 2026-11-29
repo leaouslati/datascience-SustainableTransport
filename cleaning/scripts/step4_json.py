@@ -101,6 +101,9 @@ def clean_snapshots(df):
         .dt.tz_convert("America/New_York")
     )
 
+    for c in ['feed_updated_ny', 'snapshot_time_ny', 'last_reported_ny']:
+      df[c] = df[c].dt.strftime('%Y-%m-%dT%H:%M:%S%z')
+
     return df
 
 
