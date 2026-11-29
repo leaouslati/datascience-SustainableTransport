@@ -1,0 +1,2177 @@
+station_id,station_name,latitude,longitude
+2733.03,67 St & Erik Pl,40.633385,-74.016562
+2782.02,5 Ave & 67 St,40.635679,-74.020005
+2821.05,7 Ave & 62 St,40.635560,-74.012980
+2832.03,4 Ave & Shore Road Dr,40.637033,-74.022141
+2861.02,57 St & 7 Ave,40.638566,-74.010147
+2872.02,63 St & 5 Ave,40.637660,-74.017820
+2883.03,3 Ave & Wakeman Pl,40.638246,-74.024714
+2898.01,Cortelyou Rd & Stratford Rd,40.639660,-73.968070
+2912.08,6 Ave & 60 St,40.638196,-74.013821
+2923.01,62 St & 4 Ave,40.639859,-74.019776
+2932.03,Wakeman Pl & Ridge Blvd,40.639421,-74.026823
+2951.05,55 St & 7 Ave,40.639673,-74.008957
+2961.05,59 St & 5 Ave,40.640125,-74.015726
+2971.02,64 St & 3 Ave,40.639978,-74.023240
+2984.04,Cortelyou Rd & Argyle Rd,40.640340,-73.966030
+3000.08,6 Ave & 55 St,40.640831,-74.010996
+3007.05,Church Ave & Story St,40.642031,-73.981073
+3011.03,59 St & 4 Ave,40.641269,-74.017651
+3019.02,65 St & 2 Ave,40.640493,-74.025640
+3019.03,Keegan Rd & 2 Ave,40.642431,-74.025536
+3022.01,Cortelyou Rd & E 19 St,40.642690,-73.960990
+3034.02,Matthews Ct & Coney Island Ave,40.642350,-73.969510
+3038.08,50 St & 7 Ave,40.642501,-74.006055
+3046.03,E 3 St & Church Ave,40.643817,-73.977433
+3050.03,55 St & 5 Ave,40.642408,-74.013318
+3056.05,12 Ave & 36 St,40.643546,-73.986418
+3070.04,E 16 St & Cortelyou Rd,40.641730,-73.963640
+3084.05,52 St & 6 Ave,40.642703,-74.009441
+3087.01,Cortelyou Rd & E 34 St,40.644540,-73.944860
+3090.06,Church Ave & McDonald Ave,40.642809,-73.979239
+3093.07,57 St & 4 Ave,40.642622,-74.016866
+3113.06,Rugby Rd & Beverley Rd,40.644350,-73.965910
+3113.10,Stratford Rd & Beverley Rd,40.643780,-73.968670
+3117.05,46 St & 7 Ave,40.644743,-74.003754
+3121.01,Cortelyou Rd & Albany Ave,40.644830,-73.938530
+3125.09,Ocean Pkwy & Church Ave,40.644719,-73.974515
+3129.08,53 St & 5 Ave,40.643371,-74.011884
+3132.09,Beverley Rd & Nostrand Ave,40.645070,-73.948800
+3135.04,Chester Ave & 12 Ave,40.644367,-73.984276
+3138.03,56 St & 2 Ave,40.645705,-74.020292
+3138.09,58 St & 2 Ave,40.644512,-74.021506
+3140.09,Bedford Ave & Beverley Rd,40.644910,-73.954870
+3148.08,E 17 St & Beverley Rd,40.644660,-73.963220
+3148.09,E 19 St & Beverley Rd,40.644830,-73.961300
+3155.01,Schenectady Ave & Cortelyou Rd,40.645350,-73.932680
+3157.08,Turner Pl & Coney Island Ave,40.645210,-73.970730
+3161.02,46 St & 6 Ave,40.645921,-74.005708
+3164.04,Brooklyn Ave & Beverley Rd,40.645750,-73.943310
+3166.03,Albemarle Rd & McDonald Ave,40.645074,-73.979681
+3169.07,53 St & 4 Ave,40.644862,-74.014531
+3172.01,Tilden Ave & Nostrand Ave,40.646830,-73.949330
+3178.02,57 St & 1 Ave,40.646377,-74.023087
+3180.02,Beverley Rd & Flatbush Ave,40.644990,-73.958180
+3180.09,Albemarle Rd & E 21 St,40.647410,-73.959330
+3187.01,Beverley Rd & E 49 St,40.646210,-73.930670
+3188.04,Rugby Rd & Albemarle Rd,40.646720,-73.966370
+3192.05,7 Ave & 41 St,40.647379,-74.000911
+3199.01,Caton Ave & E 7 St,40.647718,-73.973663
+3202.06,48 St & 5 Ave,40.646351,-74.009271
+3205.06,Brooklyn Ave & Tilden Ave,40.647250,-73.943520
+3208.07,Dahill Rd & 12 Ave,40.646037,-73.980963
+3211.06,53 St & 2 Ave,40.647440,-74.018846
+3214.04,Tilden Ave & Lott St,40.646610,-73.954010
+3220.01,58 St & Pier 4,40.646475,-74.026081
+3223.07,Ocean Ave & Tennis Ct,40.648730,-73.960840
+3229.07,E 48 St & Tilden Ave,40.647950,-73.931820
+3230.01,Caton Ave & E 10 St,40.648481,-73.970580
+3233.02,5 Ave & 44 St,40.648650,-74.006460
+3240.15,Fort Hamilton Pkwy & E 5 St,40.649037,-73.976730
+3243.02,47 St & 3 Ave,40.649143,-74.012384
+3246.06,New York Ave & Snyder Ave,40.648680,-73.946350
+3253.01,52 St & 1 Ave,40.649292,-74.020105
+3256.04,Bedford Ave & Albemarle Rd,40.647960,-73.955600
+3263.01,E 18 St & Church Ave,40.649580,-73.963160
+3266.01,7 Ave & 40 St,40.648169,-74.000057
+3272.01,E 8 St & Caton Ave,40.648055,-73.972432
+3275.03,45 St & 4 Ave,40.649145,-74.009486
+3278.07,Brooklyn Ave & Snyder Ave,40.649150,-73.943680
+3280.04,Fort Hamilton Pkwy & E 2 St,40.648005,-73.979342
+3283.05,48 St & 2 Ave,40.650176,-74.015606
+3286.07,Rogers Ave & Snyder Ave,40.648710,-73.952180
+3294.03,E 21 St & Church Ave,40.650070,-73.960010
+3300.04,E 49 St & Church Ave,40.651820,-73.931350
+3300.06,Snyder Ave & Schenectady Ave,40.650000,-73.932960
+3303.03,Caton Ave & Argyle Rd,40.649681,-73.967829
+3306.03,5 Ave & 41 St,40.649983,-74.005144
+3309.04,Church Ave & E 42 St,40.651270,-73.938180
+3312.07,Prospect Ave & Greenwood Ave,40.651745,-73.975988
+3315.05,44 St & 3 Ave,40.651173,-74.011405
+3318.05,E 34 St & Church Ave,40.651160,-73.945770
+3327.01,Lott St & Erasmus St,40.649490,-73.954080
+3335.09,Caton Ave & St. Pauls Pl,40.651530,-73.962770
+3341.06,Church Ave & E 45 St,40.651590,-73.935350
+3344.02,Park Circle & East Dr,40.651566,-73.972212
+3347.03,41 St & 4 Ave,40.651354,-74.007168
+3350.04,E 38 St & Church Ave,40.651060,-73.941930
+3353.04,Greenwood Ave & E 4 St,40.650739,-73.977739
+3356.05,44 St & 2 Ave,40.652502,-74.013587
+3359.01,Church Ave & Nostrand Ave,40.650740,-73.949860
+3359.03,Linden Blvd & Nostrand Ave,40.652720,-73.949940
+3368.04,Caton Ave & Bedford Ave,40.652370,-73.956230
+3373.01,E 51 St & Linden Blvd,40.653990,-73.929670
+3376.02,Parade Pl & Crooke Ave,40.651847,-73.965248
+3376.04,Parkside Ave & Parade Pl,40.653200,-73.966390
+3379.03,5 Ave & 37 St,40.652657,-74.002356
+3382.04,Troy Ave & Linden Blvd,40.653300,-73.936440
+3385.06,Prospect Park SW & Greenwood Ave,40.652563,-73.972573
+3388.02,41 St & 3 Ave,40.652512,-74.008906
+3388.03,40 St & 3 Ave,40.653500,-74.009020
+3391.10,E 34 St & Linden Blvd,40.653020,-73.945990
+3394.03,McDonald Ave & Vanderbilt St,40.651654,-73.981231
+3400.04,Rogers Ave & Lenox Rd,40.653780,-73.952730
+3408.05,Ocean Ave & Crooke Ave,40.653260,-73.961720
+3420.01,36 St & 4 Ave,40.654144,-74.004220
+3423.10,Clarkson Ave & E 40 St,40.655920,-73.940680
+3426.02,Prospect Ave & Vanderbilt St,40.653368,-73.976291
+3428.02,42 St & 1 Ave,40.654798,-74.014372
+3431.02,New York Ave & Lenox Rd,40.654580,-73.947160
+3439.03,Bedford Ave & Clarkson Ave,40.655190,-73.956400
+3448.02,Parkside Ave & Ocean Ave,40.654850,-73.962170
+3451.01,34 St & 5 Ave,40.654098,-74.001131
+3454.01,Clarkson Ave & Troy Ave,40.656330,-73.936480
+3457.03,Prospect Park SW & Vanderbilt St,40.654820,-73.973217
+3460.01,2 Ave & 36 St,40.657089,-74.008702
+3460.02,36 St & 3 Ave,40.655716,-74.006664
+3460.06,2 Ave & 37 St,40.656240,-74.009330
+3463.01,Clarkson Ave & E 37 St,40.655770,-73.943200
+3472.03,Clarkson Ave & Nostrand Ave,40.655500,-73.949750
+3480.04,Parkside Ave & Flatbush Ave,40.655630,-73.959680
+3486.02,Clarkson Ave & Utica Ave,40.656660,-73.931090
+3492.04,34 St & 4 Ave,40.655278,-74.003101
+3495.08,Lenox Rd & E 43 St,40.654960,-73.937650
+3498.09,Prospect Park SW & 16 St,40.657265,-73.974165
+3504.02,New York Ave & Hawthorne St,40.657940,-73.947350
+3507.04,Prospect Park W & 20 St,40.656633,-73.983864
+3512.03,Winthrop St & Rogers Ave,40.656860,-73.953310
+3515.01,7 Ave & 22 St,40.658029,-73.989605
+3520.01,Flatbush Ave & Fenimore St,40.657980,-73.960510
+3523.06,29 St & 5 Ave,40.656986,-73.998194
+3526.04,Winthrop St & Schenectady Ave,40.658200,-73.933800
+3532.02,2 Ave & 32 St,40.659176,-74.006584
+3535.03,Winthrop St & Albany Ave,40.657700,-73.939800
+3538.09,11 Ave & Prospect Ave,40.656290,-73.977335
+3544.02,Winthrop St & Nostrand Ave,40.657070,-73.950050
+3547.04,19 St & 8 Ave,40.658489,-73.985543
+3552.09,Bedford Ave & Fenimore St,40.658150,-73.956740
+3555.04,24 St & 5 Ave,40.659555,-73.995068
+3564.04,30 St & 4 Ave,40.657743,-74.001141
+3567.05,Rutland Rd & E 45 St,40.660340,-73.936180
+3576.10,Rutland Rd & Brooklyn Ave,40.659690,-73.945170
+3579.04,Windsor Pl & Howard Pl,40.659491,-73.980139
+3585.06,Nostrand Ave & Rutland Rd,40.659500,-73.950410
+3588.01,7 Ave & 20 St,40.659053,-73.988540
+3593.01,Maple St & Flatbush Ave,40.660260,-73.960450
+3593.10,Flatbush Ave & Lincoln Rd,40.661310,-73.960910
+3596.04,4 Ave & 26 St,40.660079,-73.998633
+3608.06,Maple St & Albany Ave,40.661550,-73.939740
+3611.02,Prospect Park SW & 10 Ave,40.659945,-73.977504
+3617.02,Maple St & New York Ave,40.661040,-73.947950
+3620.02,Windsor Pl & 8 Ave,40.660906,-73.983074
+3625.04,Bedford Ave & Maple St,40.660350,-73.956790
+3625.07,Rogers Ave & Lincoln Rd,40.661270,-73.953520
+3628.11,6 Ave & 21 St,40.660160,-73.990974
+3633.08,Lincoln Rd & Ocean Ave,40.660500,-73.962600
+3639.04,Schenectady Ave & Maple St,40.661780,-73.934450
+3648.08,Kingston Ave & E New York Ave,40.662190,-73.942930
+3651.04,West Drive & Prospect Park West,40.661063,-73.979453
+3657.06,Sterling St & Nostrand Ave,40.663180,-73.950760
+3660.07,7 Ave & 17 St,40.660938,-73.986804
+3665.06,Sterling St & Bedford Ave,40.662706,-73.956912
+3668.04,21 St & 4 Ave,40.662584,-73.995554
+3680.04,E New York Ave & Troy Ave,40.662270,-73.937620
+3688.06,Brooklyn Ave & Lefferts Ave,40.662564,-73.945565
+3696.05,Rogers Ave & Sterling St,40.663062,-73.953875
+3699.07,17 St & 5 Ave,40.663493,-73.991007
+3704.01,Washington Ave & Empire Blvd,40.663140,-73.960570
+3704.04,Flatbush Ave & Ocean Ave,40.663657,-73.963014
+3707.01,23 St & 3 Ave,40.662611,-73.998623
+3710.07,Lefferts Ave & Schenectady Ave,40.663430,-73.934720
+3719.02,Lefferts Ave & Albany Ave,40.662880,-73.940190
+3722.04,Prospect Park West & 8 St,40.665147,-73.976376
+3728.04,Empire Blvd & New York Ave,40.664030,-73.947690
+3728.05,New York Ave & Montgomery St,40.665090,-73.948240
+3731.11,14 St & 7 Ave,40.663779,-73.983968
+3736.03,Bedford Ave & Montgomery St,40.665816,-73.956934
+3739.06,4 Ave & 17 St,40.665507,-73.993037
+3742.11,Carroll St & Rochester Ave,40.665980,-73.928400
+3751.05,Crown St & Troy Ave,40.665590,-73.937120
+3759.07,Kingston Ave & Montgomery St,40.664810,-73.942690
+3762.08,10 St & 7 Ave,40.666208,-73.981999
+3768.02,Crown St & Rogers Ave,40.666390,-73.953460
+3771.06,14 St & 5 Ave,40.666287,-73.988951
+3776.05,Montgomery St & Franklin Ave,40.666439,-73.960556
+3776.10,McKeever Pl & Sullivan Pl,40.664323,-73.959218
+3779.02,3 Ave & 17 St,40.666168,-73.995549
+3782.03,Carroll St & Utica Ave,40.666190,-73.931620
+3791.02,Albany Ave & Carroll St,40.666700,-73.939720
+3803.05,6 Ave & 12 St,40.666318,-73.985462
+3803.09,6 Ave & 9 St,40.668127,-73.983776
+3811.05,16 St & 4 Ave,40.666197,-73.992466
+3814.01,Buffalo Ave & E New York Ave,40.665910,-73.926020
+3822.08,Schenectady Ave & President St,40.667320,-73.933980
+3831.03,Kingston Ave & Carroll St,40.666880,-73.942500
+3834.10,6 St & 7 Ave,40.668663,-73.979881
+3839.02,President St & Nostrand Ave,40.668110,-73.950500
+3842.08,10 St & 5 Ave,40.668627,-73.987001
+3845.05,Eastern Pkwy & Ralph Ave,40.668520,-73.922840
+3847.04,Carroll St & Franklin Ave,40.667941,-73.958800
+3850.03,3 Ave & 14 St,40.668546,-73.993333
+3853.02,Eastern Pkwy & Rochester Ave,40.668460,-73.928200
+3856.03,Flatbush Ave & Eastern Pkwy,40.668757,-73.966438
+3862.07,Eastern Pkwy & Troy Ave,40.669290,-73.936790
+3865.05,3 St & Prospect Park West,40.668132,-73.973638
+3871.02,Eastern Pkwy & Brooklyn Ave,40.669390,-73.945140
+3874.01,5 St & 6 Ave,40.670484,-73.982090
+3877.04,Pitkin Ave & Grafton St,40.668520,-73.919080
+3879.04,Union St & Bedford Ave,40.669178,-73.955416
+3882.01,12 St & 4 Ave,40.668603,-73.990439
+3885.06,Buffalo Ave & St John's Pl,40.670150,-73.925380
+3887.03,Carroll St & Washington Ave,40.668674,-73.961815
+3893.03,Eastern Pkwy & Schenectady Ave,40.668760,-73.933760
+3902.06,Eastern Pkwy & Kingston Ave,40.669590,-73.942370
+3905.15,3 St & 7 Ave,40.670384,-73.978397
+3911.05,Eastern Pkwy & Nostrand Ave,40.669670,-73.950300
+3914.02,7 St & 5 Ave,40.670492,-73.985417
+3917.03,St Johns Pl & Howard Ave,40.669920,-73.920020
+3919.07,Eastern Pkwy & Franklin Ave (NE Corner),40.670777,-73.957680
+3919.12,Eastern Pkwy & Franklin Ave (SW Corner),40.670529,-73.958222
+3922.02,10 St & 2 Ave,40.671907,-73.993612
+3925.03,Sterling Pl & Rochester Ave,40.671280,-73.928250
+3928.08,Eastern Pkwy & Washington Ave,40.671649,-73.963114
+3931.09,Bay St & Court St,40.671409,-74.001328
+3934.06,Sterling Pl & Schenectady Ave,40.671600,-73.933780
+3934.07,Troy Ave & Park Pl,40.672510,-73.936420
+3940.04,Sigourney St & Columbia St,40.672672,-74.008795
+3943.03,St Johns Pl & Kingston Ave,40.671130,-73.942220
+3946.07,1 St & 6 Ave,40.672784,-73.979826
+3950.03,Park Pl & Thomas S. Boyland St,40.671540,-73.914330
+3952.07,Lincoln Pl & Nostrand Ave,40.670770,-73.950700
+3955.05,4 Ave & 9 St,40.670514,-73.988766
+3958.02,Sterling Pl & Ralph Ave,40.670950,-73.922220
+3960.01,Lincoln Pl & Classon Ave,40.672168,-73.960900
+3966.01,St Johns Pl & Utica Ave,40.670500,-73.930800
+3966.03,Park Pl & Utica Ave,40.672420,-73.930940
+3972.08,Henry St & Bay St,40.672506,-74.004947
+3975.02,Albany Ave & Park Pl,40.672970,-73.938960
+3978.13,Garfield Pl & 8 Ave,40.671198,-73.974841
+3981.10,Dwight St & Van Dyke St,40.673636,-74.011956
+3982.01,Eastern Pkwy & St Marks Ave,40.673190,-73.910830
+3984.02,Sterling Pl & New York Ave,40.672340,-73.947630
+3987.06,5 Ave & 3 St,40.672816,-73.983524
+3991.04,Prospect Pl & Howard Ave,40.672610,-73.919770
+3993.03,Sterling Pl & Bedford Ave,40.672695,-73.954131
+3996.01,7 St & 3 Ave,40.672603,-73.989830
+3999.06,Park Pl & Buffalo Ave,40.672020,-73.925390
+4001.09,St Johns Pl & Washington Ave,40.673724,-73.963161
+4007.01,Schenectady Ave & Prospect Pl,40.673510,-73.933630
+4010.01,Plaza St East & Flatbush Ave,40.673134,-73.969106
+4010.13,Plaza St West & Flatbush Ave,40.675021,-73.971115
+4010.15,Grand Army Plaza & Plaza St West,40.672968,-73.970880
+4013.08,Columbia St & Lorraine St,40.674706,-74.007557
+4014.01,Pacific St & Sackman St,40.675220,-73.906100
+4016.03,Kingston Ave & Park Pl,40.673080,-73.941910
+4019.06,Carroll St & 6 Ave,40.674089,-73.978728
+4023.01,St Marks Ave & Thomas S. Boyland St,40.673130,-73.913870
+4023.05,Pacific St & Thomas S. Boyland St,40.675680,-73.913960
+4025.02,Prospect Pl & Nostrand Ave,40.674280,-73.950300
+4028.03,3 St & 3 Ave,40.675070,-73.987752
+4028.04,4 Ave & 3 St,40.673746,-73.985649
+4031.05,St Marks Ave & Ralph Ave,40.673720,-73.921990
+4033.16,Sterling Pl & Franklin Ave,40.673248,-73.956895
+4033.18,Sterling Pl & Classon Ave,40.673941,-73.960260
+4039.04,St Marks Ave & Rochester Ave,40.674040,-73.927720
+4042.08,Underhill Ave & Lincoln Pl,40.674012,-73.967146
+4045.01,Clinton St & Centre St,40.674340,-74.001947
+4048.03,Bergen St & Troy Ave,40.675240,-73.935960
+4051.01,Berkeley Pl & 7 Ave,40.675147,-73.975232
+4054.06,Dwight St & Dikeman St,40.674875,-74.010480
+4055.04,Bergen St & Mother Gaston Blvd,40.673740,-73.908520
+4057.04,Brooklyn Ave & Prospect Pl,40.674120,-73.944470
+4060.09,Carroll St & 5 Ave,40.675162,-73.981483
+4064.03,Bergen St & Saratoga Ave,40.674230,-73.916560
+4066.15,Bedford Ave & Bergen St,40.676368,-73.952918
+4072.02,Bergen St & Buffalo Ave,40.674700,-73.925120
+4074.14,Classon Ave & St Marks Ave,40.676513,-73.959431
+4077.04,Smith St & 9 St,40.674696,-73.997858
+4077.07,Court St & Nelson St,40.676395,-73.998699
+4080.01,Schenectady Ave & Pacific St,40.676860,-73.933270
+4086.05,Columbia St & W 9 St,40.676999,-74.006471
+4086.06,Henry St & W 9 St,40.676374,-74.003250
+4087.01,Van Sinderen Ave & Atlantic Ave,40.676210,-73.903510
+4089.01,Bergen St & Kingston Ave,40.675600,-73.941500
+4095.03,Van Brunt St & Wolcott St,40.677343,-74.012751
+4095.10,Van Brunt St & Van Dyke St,40.675833,-74.014726
+4096.08,Dean St & Rockaway Ave,40.674860,-73.911230
+4098.06,New York Ave & St Marks Ave,40.675140,-73.947160
+4101.17,President St & 4 Ave,40.676757,-73.983262
+4105.01,Pacific St & Ralph Ave,40.676070,-73.921710
+4107.05,Franklin Ave & St Marks Ave,40.675832,-73.956168
+4107.13,Dean St & Franklin Ave,40.677592,-73.955637
+4110.10,3 St & Hoyt St,40.677729,-73.993641
+4113.01,Pacific St & Rochester Ave,40.676390,-73.927480
+4116.08,Prospect Pl & Underhill Ave,40.676969,-73.965790
+4116.09,Washington Ave & Park Pl,40.675832,-73.963308
+4119.04,Clinton St & 4 Place,40.678356,-74.000145
+4120.02,Fulton St & Williams Ave,40.677090,-73.900800
+4122.03,Pacific St & Troy Ave,40.676860,-73.936070
+4125.07,7 Ave & Park Pl,40.677615,-73.973243
+4128.08,Pioneer St & Richards St,40.677775,-74.009461
+4129.10,Herkimer St & Eastern Pkwy,40.677380,-73.908290
+4131.03,Brooklyn Ave & Dean St,40.676690,-73.944370
+4134.06,Berkeley Pl & 6 Ave,40.676530,-73.978469
+4137.10,Coffey St & Conover St,40.677236,-74.015665
+4137.14,Coffey St & Ferris St,40.678184,-74.017017
+4138.04,Thomas S. Boyland St & Fulton St,40.678540,-73.913670
+4140.03,Pacific St & Nostrand Ave,40.677600,-73.949630
+4143.04,3 Ave & Carroll St,40.677027,-73.986500
+4146.02,Columbus Pl & Atlantic Ave,40.677170,-73.922850
+4148.07,Pacific St & Classon Ave,40.679194,-73.958790
+4151.01,Smith St & 3 St,40.678724,-73.995991
+4154.02,Pacific St & Utica Ave,40.676700,-73.930510
+4157.10,Bergen St & Vanderbilt Ave,40.679439,-73.968044
+4157.15,Prospect Pl & Vanderbilt Ave,40.677675,-73.969021
+4161.01,Van Sinderen Ave & Truxton St,40.678600,-73.903690
+4166.08,Prospect Pl & 6 Ave,40.679331,-73.975195
+4169.04,Pioneer St & Van Brunt St,40.679043,-74.011169
+4170.08,Somers St & Rockaway Ave,40.678720,-73.911050
+4172.04,Herkimer St & New York Ave,40.679550,-73.947090
+4175.14,Douglass St & 4 Ave,40.679279,-73.981540
+4175.15,Union St & 4 Ave,40.677274,-73.982820
+4179.03,Fulton St & Saratoga Ave,40.678530,-73.916420
+4181.10,Brevoort Pl & Bedford Ave,40.680120,-73.953620
+4184.08,President St & Hoyt St,40.680057,-73.991753
+4187.04,Sumpter St & Fulton St,40.679230,-73.925880
+4190.06,Grand Ave & Bergen St,40.678045,-73.962408
+4193.14,1 Pl & Clinton St,40.680959,-73.999057
+4196.01,Lewis Ave & Fulton St,40.679720,-73.934670
+4196.05,Chauncey St & Stuyvesant Ave,40.680120,-73.931680
+4199.12,Carlton Ave & Dean St,40.680974,-73.971010
+4199.13,Carlton Ave & St Marks Ave,40.679119,-73.971763
+4202.04,Richards St & Delavan St,40.679433,-74.007850
+4203.04,Somers St & Broadway,40.679450,-73.904740
+4205.06,Kingston Ave & Herkimer St,40.678907,-73.941428
+4208.01,Sterling Pl & 5 Ave,40.678970,-73.978553
+4212.01,MacDougal St & Rockaway Ave,40.680180,-73.911360
+4214.03,Macon St & Nostrand Ave,40.680983,-73.950048
+4214.04,Verona Pl & Fulton St,40.680356,-73.947679
+4217.02,Douglass St & 3 Ave,40.680213,-73.984327
+4217.06,Degraw St & 3 Ave,40.679770,-73.984700
+4220.02,Ralph Ave & Fulton St,40.679220,-73.921920
+4222.02,Lefferts Pl & Franklin Ave,40.680342,-73.955769
+4225.14,Carroll St & Smith St,40.680611,-73.994758
+4228.02,Fulton St & Utica Ave,40.679427,-73.929891
+4228.06,Chauncey St & Malcolm X Blvd,40.680440,-73.928420
+4231.04,Underhill Ave & Pacific St,40.680484,-73.964680
+4237.01,Lewis Ave & Decatur St,40.681460,-73.934903
+4237.02,Albany Ave & Fulton St,40.680010,-73.938475
+4243.01,Commerce St & Van Brunt St,40.681212,-74.008609
+4244.06,Broadway & Furman Ave,40.681390,-73.907560
+4246.02,MacDonough St & Marcy Ave,40.680780,-73.946130
+4249.01,St Marks Pl & 4 Ave,40.681970,-73.980340
+4253.02,Thomas S. Boyland St & Marion St,40.681466,-73.914157
+4255.05,Hancock St & Bedford Ave,40.682166,-73.953990
+4258.07,Degraw St & Hoyt St,40.681990,-73.990790
+4261.03,Patchen Ave & Bainbridge St,40.681430,-73.925650
+4263.12,Fulton St & Irving Pl,40.681860,-73.959432
+4266.03,Clinton St & Union St,40.683116,-73.997853
+4278.03,Marcus Garvey Blvd & Macon St,40.682601,-73.938037
+4281.08,Bergen St & Flatbush Ave,40.680945,-73.975673
+4285.09,Rockaway Ave & Bainbridge St,40.683200,-73.911666
+4290.06,Wyckoff St & 3 Ave,40.682755,-73.982586
+4293.05,Chauncey St & Howard Ave,40.681580,-73.919590
+4298.05,Degraw St & Smith St,40.682915,-73.993182
+4301.04,Macon St & Patchen Ave,40.683740,-73.926100
+4301.07,MacDonough St & Malcolm X Blvd,40.682730,-73.929260
+4307.13,President St & Henry St,40.682800,-73.999904
+4310.06,Macon St & Lewis Ave,40.682820,-73.934880
+4317.05,Bushwick Ave & Furman Ave,40.682810,-73.906230
+4319.07,Halsey St & Tompkins Ave,40.682369,-73.944118
+4322.06,Bergen St & 4 Ave,40.682564,-73.979898
+4325.03,Thomas S. Boyland St & Macon St,40.684910,-73.914930
+4327.09,Putnam Ave & Nostrand Ave,40.684020,-73.949770
+4330.09,Hoyt St & Warren St,40.684355,-73.989016
+4334.02,Halsey St & Ralph Ave,40.684940,-73.922990
+4336.01,Monroe St & Classon Ave,40.684568,-73.958811
+4339.01,Butler St & Court St,40.684989,-73.994403
+4342.04,Hancock St & Malcolm X Blvd,40.684870,-73.929300
+4345.11,Fulton St & Waverly Ave,40.683239,-73.965996
+4348.07,Carroll St & Columbia St,40.683046,-74.003486
+4354.05,S Portland Ave & Hanson Pl,40.685396,-73.974315
+4354.07,Atlantic Ave & Fort Greene Pl,40.683826,-73.976323
+4357.01,Moffat St & Bushwick,40.684580,-73.909250
+4362.04,Pacific St & Nevins St,40.685376,-73.983021
+4366.01,Halsey St & Broadway,40.685650,-73.915640
+4366.10,Decatur St & Saratoga Ave,40.683320,-73.917110
+4368.05,Monroe St & Bedford Ave,40.685144,-73.953809
+4371.01,Warren St & Smith St,40.685424,-73.991278
+4374.01,Picnic Point,40.685126,-74.025353
+4375.02,Jefferson Ave & Patchen Ave,40.686090,-73.926280
+4377.04,Cambridge Pl & Gates Ave,40.684880,-73.963040
+4380.08,Henry St & Degraw St,40.684751,-73.999173
+4383.06,Hancock St & Stuyvesant Ave,40.684540,-73.932200
+4386.05,Fulton St & Clermont Ave,40.684157,-73.969223
+4386.07,Carlton Ave & Greene Ave,40.685957,-73.971468
+4392.04,Putnam Ave & Throop Ave,40.685153,-73.941110
+4395.07,Hanson Pl & Ashland Pl,40.685068,-73.977908
+4399.03,Eldert St & Bushwick Ave,40.686520,-73.913210
+4401.04,Marcy Ave & Gates Ave,40.686679,-73.947417
+4404.10,Bond St & Bergen St,40.684967,-73.986208
+4408.07,Macon St & Howard Ave,40.684520,-73.920110
+4410.02,Franklin Ave & Quincy St,40.686360,-73.956780
+4413.08,Warren St & Court St,40.686371,-73.993833
+4416.10,Madison St & Malcolm X Blvd,40.687130,-73.930080
+4422.04,Columbia St & Degraw St,40.685930,-74.002424
+4422.05,Columbia St & Kane St,40.687632,-74.001626
+4425.02,Lewis Ave & Madison St,40.686312,-73.935775
+4428.02,Cumberland St & Lafayette Ave,40.687534,-73.972652
+4432.10,Central Ave & Decatur St,40.688200,-73.907980
+4434.06,Monroe St & Tompkins Ave,40.686203,-73.944694
+4437.01,3 Ave & Schermerhorn St,40.686832,-73.979677
+4437.09,Nevins St & Schermerhorn St,40.687372,-73.981761
+4440.02,Yankee Ferry Terminal,40.687066,-74.016756
+4441.06,Broadway & Hancock St,40.686630,-73.916800
+4446.01,Bergen St & Smith St,40.686744,-73.990632
+4446.03,Pacific St & Smith St,40.687881,-73.989393
+4446.05,Dean St & Hoyt St,40.686444,-73.987591
+4450.06,Putnam Ave & Ralph Ave,40.687050,-73.923380
+4452.03,Lexington Ave & Classon Ave,40.686768,-73.959282
+4455.10,Congress St & Clinton St,40.688255,-73.995452
+4455.11,Kane St & Clinton St,40.686176,-73.996453
+4458.06,Stuyvesant Ave & Gates Ave,40.688340,-73.933060
+4461.01,Clermont Ave & Lafayette Ave,40.687645,-73.969689
+4461.04,DeKalb Ave & Vanderbilt Ave,40.689407,-73.968855
+4461.07,Waverly Ave & Lafayette Ave,40.688231,-73.966804
+4467.03,Monroe St & Marcus Garvey Blvd,40.686722,-73.938988
+4470.09,Lafayette Ave & Ft Greene Pl,40.687002,-73.976650
+4474.01,Halsey St & Evergreen Ave,40.688580,-73.912270
+4476.03,Marcy Ave & Lafayette Ave,40.690082,-73.947915
+4479.06,Bond St & Fulton St,40.689622,-73.983043
+4479.10,Schermerhorn St & Hoyt St,40.688626,-73.985191
+4483.10,Broadway & Madison St,40.688220,-73.919660
+4485.10,Clifton Pl & Bedford Ave,40.688655,-73.955156
+4488.08,Court St & State St,40.690238,-73.992031
+4491.09,Monroe St & Patchen Ave,40.688140,-73.926930
+4494.04,Lafayette Ave & St James Pl,40.688515,-73.964763
+4500.07,Lexington Ave & Stuyvesant Ave,40.689730,-73.933530
+4507.07,Wilson Ave & Moffat St,40.689060,-73.905060
+4510.04,Greene Ave & Throop Ave,40.689493,-73.942061
+4513.06,DeKalb Ave & Hudson Ave,40.689888,-73.981013
+4513.09,Ashland Pl & Dekalb Ave,40.690065,-73.978776
+4517.03,Jefferson Ave & Evergreen Ave,40.689890,-73.914580
+4519.02,Greene Ave & Nostrand Ave,40.688334,-73.950916
+4519.04,Kosciuszko St & Nostrand Ave,40.690725,-73.951335
+4522.07,State St & Smith St,40.689170,-73.988600
+4526.01,Grove St & Broadway,40.690470,-73.923511
+4528.01,DeKalb Ave & Franklin Ave,40.690648,-73.957462
+4528.03,Lafayette Ave & Franklin Ave,40.689271,-73.957324
+4531.05,Henry St & Atlantic Ave,40.690893,-73.996123
+4534.06,Lexington Ave & Patchen Ave,40.690400,-73.927700
+4543.07,Lewis Ave & Greene Ave,40.689950,-73.936500
+4546.05,Washington Park,40.691782,-73.973730
+4546.06,DeKalb Ave & S Portland Ave,40.689670,-73.975274
+4550.05,Central Ave & Covert St,40.689290,-73.909510
+4553.04,Kosciuszko St & Tompkins Ave,40.691283,-73.945242
+4560.01,Madison St & Evergreen Ave,40.691220,-73.916930
+4562.02,DeKalb Ave & Bedford Ave,40.690894,-73.955195
+4565.07,Schermerhorn St & Court St,40.691036,-73.992011
+4568.01,Van Buren St & Broadway,40.692000,-73.926170
+4576.11,Lafayette Ave & Stuyvesant Ave,40.691993,-73.932550
+4582.08,Knickerbocker Ave & Moffat St,40.690434,-73.903737
+4587.02,Willoughby St & Ashland Pl,40.691780,-73.978770
+4590.01,Soissons Landing,40.692317,-74.014866
+4591.04,Central Ave & Weirfield St,40.690550,-73.911810
+4593.05,Marcy Ave & Hart St,40.693022,-73.948680
+4596.05,Duffield St & Willoughby St,40.692216,-73.984284
+4596.09,Lawrence St & Willoughby St,40.692362,-73.986317
+4600.09,Bushwick Ave & Linden St,40.691460,-73.921460
+4605.04,Clinton St & Joralemon St,40.692395,-73.993379
+4608.01,Broadway & Kosciuszko St,40.693290,-73.928520
+4611.03,Willoughby Ave & Hall St,40.691960,-73.965369
+4614.04,Atlantic Ave & Furman St,40.691652,-73.999979
+4615.01,Wyckoff Ave & Cooper Ave,40.693380,-73.900610
+4617.01,Lewis Ave & Kosciuszko St,40.692371,-73.937054
+4620.02,Adelphi St & Myrtle Ave,40.693083,-73.971789
+4623.02,Knickerbocker Ave & Halsey St,40.693000,-73.908240
+4625.01,Pulaski St & Throop Ave,40.693115,-73.943149
+4628.05,Willoughby St & Fleet St,40.691966,-73.981302
+4628.07,Myrtle Ave & Fleet Pl,40.693534,-73.981909
+4632.10,Central Ave & Woodbine St,40.692960,-73.916050
+4634.02,Willoughby Ave & Walworth St,40.693317,-73.953820
+4637.06,Fulton St & Adams St,40.692418,-73.989495
+4640.01,Bushwick Ave & Harman St,40.693560,-73.925240
+4645.04,Henry St & Remsen St,40.694010,-73.994651
+4645.09,Hicks St & Montague St,40.695128,-73.995951
+4648.03,Malcolm X Blvd & DeKalb Ave,40.693800,-73.931140
+4651.02,Clinton Ave & Myrtle Ave,40.693261,-73.968896
+4654.01,Norman St & Wyckoff Ave,40.695170,-73.903110
+4656.03,Pulaski St & Marcus Garvey Blvd,40.693398,-73.939877
+4659.02,Myrtle Ave & St Edwards St,40.693270,-73.977039
+4663.02,Knickerbocker Ave & Hancock St,40.693850,-73.909740
+4663.06,Putnam Ave & Knickerbocker Ave,40.695450,-73.911640
+4665.02,Willoughby Ave & Tompkins Ave,40.694254,-73.946269
+4668.08,Johnson St & Gold St,40.694749,-73.983625
+4672.01,Menahan St & Central Ave,40.695430,-73.919600
+4677.01,Cadman Plaza E & Tillary St,40.695977,-73.990149
+4677.06,Montague St & Clinton St,40.694272,-73.992327
+4680.05,Bushwick Ave & Dekalb Ave,40.695020,-73.928250
+4683.02,Emerson Pl & Myrtle Ave,40.693631,-73.962236
+4687.03,Cypress Ave & St Felix Ave,40.695590,-73.899270
+4689.03,Suydam St & Broadway,40.695440,-73.932230
+4689.08,Stuyvesant Ave & Hart St,40.694650,-73.934300
+4692.01,Clermont Ave & Park Ave,40.695734,-73.971297
+4695.04,Irving Ave & Halsey St,40.694670,-73.906630
+4697.01,Throop Ave & Myrtle Ave,40.696229,-73.943711
+4700.06,Park Ave & St Edwards St,40.696089,-73.978034
+4707.03,Myrtle Ave & Marcy Ave,40.695398,-73.949549
+4707.04,Nostrand Ave & Myrtle Ave,40.695270,-73.952381
+4710.06,Jay St & Tech Pl,40.695065,-73.987167
+4713.01,Central Ave & Himrod St,40.696760,-73.923020
+4715.01,Franklin Ave & Myrtle Ave,40.694546,-73.958014
+4718.08,Pierrepont St & Monroe Pl,40.695357,-73.993440
+4718.11,Montague St & Hicks St,40.695224,-73.995989
+4719.04,St Felix Ave & 61 St,40.697150,-73.893600
+4721.01,Cedar St & Evergreen Ave,40.696710,-73.928070
+4724.03,Washington Ave & Park Ave,40.696102,-73.967510
+4727.06,Summerfield St & Cypress Ave,40.696620,-73.900560
+4729.01,Myrtle Ave & Lewis Ave,40.696820,-73.937569
+4732.04,Carlton Ave & Park Ave,40.695807,-73.973556
+4732.08,Carlton Ave & Flushing Ave,40.697787,-73.973736
+4735.03,Putnam Ave & Wyckoff Ave,40.698110,-73.909040
+4735.16,Hancock St & Wyckoff Ave,40.697200,-73.906740
+4743.04,Linden St & Knickerbocker Ave,40.697140,-73.915660
+4748.07,Clinton St & Tillary St,40.696233,-73.991421
+4751.01,Cedar St & Myrtle Ave,40.697842,-73.926241
+4756.04,Brooklyn Bridge Park - Pier 2,40.698458,-73.997178
+4757.06,Seneca Ave & Decatur St,40.697230,-73.898110
+4759.02,Willoughby Ave & Myrtle Ave,40.697570,-73.930980
+4762.04,Clinton Ave & Flushing Ave,40.697940,-73.969868
+4762.05,Flushing Ave & Vanderbilt Ave,40.697950,-73.970776
+4765.07,Cypress Ave & George St,40.698120,-73.902710
+4768.02,Park Ave & Marcus Garvey Blvd,40.698617,-73.941342
+4771.07,N Portland Ave & Flushing Ave,40.697926,-73.976630
+4775.01,Irving Ave & Palmetto St,40.698000,-73.912700
+4778.03,Park Ave & Marcy Ave,40.697576,-73.948881
+4781.03,Concord St & Bridge St,40.697666,-73.984764
+4781.05,Nassau St & Duffield St,40.698477,-73.983840
+4784.02,Greene Ave & Myrtle Ave,40.698568,-73.918877
+4789.03,Clark St & Henry St,40.697601,-73.993446
+4792.03,Central Ave & Starr St,40.700003,-73.928340
+4798.02,Forest Ave & Summerfield St,40.699220,-73.897950
+4798.10,Stephen St & Seneca Ave,40.698800,-73.900700
+4801.04,Melrose St & Broadway,40.697481,-73.935877
+4804.02,Dock 72 Way & Market St,40.699850,-73.971410
+4807.02,Madison St & Cypress Ave,40.700680,-73.907420
+4812.02,Nassau St & Navy St,40.698399,-73.980689
+4812.04,Sands St Gate,40.699569,-73.979827
+4816.02,Myrtle Ave & Linden St,40.699430,-73.913370
+4816.05,Myrtle Ave & Grove St,40.699050,-73.915160
+4818.02,Nostrand Ave & Flushing Ave,40.699280,-73.953259
+4818.03,Union Ave & Wallabout St,40.700295,-73.950323
+4821.03,Sands St & Jay St,40.700119,-73.986200
+4821.06,Cadman Plaza E & Red Cross Pl,40.699918,-73.989718
+4821.10,Adams St & Prospect St,40.700763,-73.988698
+4824.03,Stockholm St & Wilson Ave,40.699304,-73.923044
+4826.04,Wallabout St & Kent Ave,40.699105,-73.960633
+4829.01,Columbia Heights & Cranberry St,40.700379,-73.995481
+4830.02,61 St & 60 Ln,40.700550,-73.894300
+4832.07,Central Ave & Melrose St,40.701120,-73.930390
+4837.03,Centre St & Seneca Ave,40.699690,-73.902200
+4840.06,Beaver St & Fayette St,40.700990,-73.939210
+4843.01,5 St & Market St,40.699997,-73.974401
+4846.01,South St & Whitehall St,40.701221,-74.012342
+4847.03,Wyckoff Ave & Gates Ave,40.699871,-73.911719
+4850.04,Tompkins Ave & Hopkins St,40.699576,-73.947084
+4853.06,Bridge St & York St,40.701334,-73.984712
+4856.05,Irving Ave & Harman St,40.701080,-73.917900
+4861.05,Henry St & Middagh St,40.700300,-73.991581
+4862.04,Myrtle Ave & 65 St,40.701170,-73.890400
+4862.07,Cooper Ave & 65 Pl,40.699530,-73.888730
+4864.09,Wilson Ave & Troutman St,40.701660,-73.927540
+4871.02,71 Ave & Myrtle Ave,40.700670,-73.899070
+4873.08,Evergreen Ave & Noll St,40.701060,-73.933180
+4880.11,Madison St & Seneca Ave,40.701830,-73.906250
+4883.03,Broadway & Whipple St,40.701666,-73.943730
+4889.06,Bus Slip & State St,40.701907,-74.013942
+4890.11,Menahan St & Wyckoff Ave,40.701130,-73.914220
+4892.02,Lorimer St & Harrison Ave,40.702726,-73.949840
+4895.03,Front St & Jay St,40.702461,-73.986842
+4895.09,Jay St & York St,40.701403,-73.986727
+4895.15,Pearl St & York St,40.701405,-73.987680
+4898.02,Irving Ave & DeKalb Ave,40.702700,-73.920950
+4903.08,Old Fulton St,40.702772,-73.993836
+4903.09,Dock St & Front St,40.702709,-73.992530
+4904.03,Cypress Hills St & Otto Rd,40.702040,-73.892880
+4906.07,George St & Wilson Ave,40.702997,-73.929970
+4912.10,Catalpa Ave & Woodward Ave,40.702290,-73.901450
+4914.03,Bushwick Ave & Forrest St,40.700760,-73.936410
+4920.13,South St & Broad St,40.701889,-74.010899
+4921.04,Cypress Ave & Palmetto St,40.701573,-73.908763
+4927.04,Front St & Gold St,40.702240,-73.982578
+4931.05,Wyckoff Ave & Stanhope St,40.703545,-73.917775
+4933.03,Marcy Ave & Lynch St,40.702753,-73.953168
+4933.04,Marcy Ave & Rutledge St,40.703681,-73.954270
+4936.01,Front St & Washington St,40.702551,-73.989402
+4936.21,Main St & Plymouth St,40.703782,-73.990734
+4939.07,Suydam St & Knickerbocker Ave,40.702013,-73.923769
+4945.06,Fresh Pond Rd & 69 Ave,40.703110,-73.895470
+4947.04,Central Ave & Flushing Ave,40.702831,-73.933300
+4953.04,South St & Gouverneur Ln,40.703554,-74.006702
+4953.08,Front St & Pine St,40.705310,-74.006130
+4954.07,Madison St & Woodward Ave,40.704080,-73.904080
+4956.02,Humboldt St & Varet St,40.703172,-73.940636
+4962.01,Broadway & Battery Pl,40.704633,-74.013617
+4962.08,Broad St & Bridge St,40.703652,-74.011678
+4962.09,Pearl St & Whitehall St,40.703144,-74.013178
+4963.13,Menahan St & Seneca Ave,40.704610,-73.910540
+4965.01,Lorimer St & Broadway,40.704118,-73.948186
+4968.03,Bridge St & Front St,40.702969,-73.984691
+4971.01,Hart St & Wyckoff Ave,40.704876,-73.919911
+4977.03,65 St & Otto Rd,40.703890,-73.891160
+4979.07,Knickerbocker Ave & George St,40.704425,-73.928360
+4982.02,Taylor St & Bedford Ave,40.705774,-73.963252
+4985.09,60 Pl & 67 Ave,40.704970,-73.899650
+4987.06,White St & Moore St,40.704508,-73.935100
+4990.02,Railroad Ave & Kay Ave,40.705148,-73.970781
+4993.02,Pearl St & Hanover Square,40.704718,-74.009260
+4993.13,Old Slip & South St,40.703367,-74.007868
+4993.15,Water St & Gouverneur Ln,40.704697,-74.008034
+4994.10,Onderdonk Ave & Gates Ave,40.704130,-73.907370
+4996.08,McKibbin St & Manhattan Ave,40.705109,-73.944073
+5001.08,Little West St & 1 Pl,40.705693,-74.016777
+5002.09,Harman St & Seneca Ave,40.705770,-73.912920
+5004.02,Boerum St & Broadway,40.705381,-73.949765
+5010.02,Willoughby Ave & Wyckoff Ave,40.705614,-73.921530
+5018.06,Knickerbocker Ave & Thames St,40.705390,-73.929760
+5021.05,Kent Ave & Division Ave,40.706564,-73.968319
+5024.10,Water St & Fletcher St,40.706411,-74.005597
+5025.02,Madison St & Forest Ave,40.705550,-73.902450
+5027.02,Bushwick Ave & McKibbin St,40.705517,-73.939360
+5033.01,Broadway & Morris St,40.705945,-74.013219
+5034.03,Menahan St & Onderdonk Ave,40.705530,-73.909600
+5036.06,Leonard St & Boerum St,40.705833,-73.946446
+5043.06,Suydam St & St Nicholas Ave,40.706360,-73.919450
+5045.05,Division Ave & Hooper St,40.706842,-73.954435
+5051.01,Wyckoff Ave & Jefferson St,40.707165,-73.923711
+5051.02,Irving Ave & Jefferson St,40.705380,-73.925350
+5053.01,Lee Ave & Taylor St,40.706732,-73.961241
+5057.07,67 Ave & Fresh Pond Rd,40.705750,-73.896760
+5057.09,64 St & Woodbine St,40.708090,-73.895490
+5059.02,McKibbin St & Bogart St,40.706237,-73.933871
+5065.10,Maiden Ln & Pearl St,40.707065,-74.007319
+5065.12,William St & Pine St,40.707179,-74.008873
+5065.14,Cliff St & Fulton St,40.708380,-74.004950
+5066.03,Fairview Ave & Linden St,40.706940,-73.906320
+5068.02,Montrose Ave & Bushwick Ave,40.707678,-73.940162
+5073.07,Greenwich St & Rector St,40.708066,-74.013560
+5074.08,Woodward Ave & Harman St,40.707930,-73.910920
+5076.04,Scholes St & Lorimer St,40.708323,-73.948732
+5082.08,Jefferson St & Cypress Ave,40.709070,-73.921570
+5084.03,Division Ave & Marcy Ave,40.707087,-73.957968
+5090.06,Harrison Pl & Porter Ave,40.706860,-73.928510
+5093.01,Bedford Ave & S 9 St,40.708531,-73.964090
+5096.12,Peck Slip & South St,40.707519,-74.001081
+5097.02,60 Pl & Linden St,40.708860,-73.901820
+5099.02,Waterbury St & Stagg St,40.710190,-73.937340
+5099.03,White St & Johnson Ave,40.707174,-73.935810
+5105.01,Liberty St & Broadway,40.709056,-74.010434
+5105.09,Liberty St & Nassau St,40.708589,-74.009355
+5106.04,Greene Ave & Grandview Ave,40.709697,-73.907856
+5108.01,Scholes St & Manhattan Ave,40.708704,-73.944862
+5114.06,West Thames St,40.708347,-74.017134
+5114.08,South End Ave & Albany St,40.709957,-74.016538
+5115.01,Onderdonk Ave & Dekalb Ave,40.708630,-73.914970
+5115.05,Willoughby Ave & Onderdonk Ave,40.709800,-73.917270
+5117.05,Stagg St & Union Ave,40.708771,-73.950953
+5123.07,Stewart Ave & Johnson Ave,40.708690,-73.925870
+5125.03,S 5 Pl & S 5 St,40.710451,-73.960876
+5125.07,Broadway & Roebling St,40.709248,-73.960631
+5128.04,Catherine St & Monroe St,40.711174,-73.996826
+5129.01,Palmetto St & Traffic Ave,40.709290,-73.894410
+5134.09,Broadway & Kent Ave,40.710888,-73.968329
+5137.10,Spruce St & Nassau St,40.711464,-74.005524
+5137.11,Fulton St & William St,40.709601,-74.006551
+5137.12,Gold St & Frankfort St,40.710700,-74.003541
+5138.03,60 Pl & Bleecker St,40.711070,-73.903000
+5140.06,Bushwick Ave & Stagg St,40.709897,-73.940080
+5145.02,Albany St & Greenwich St,40.709267,-74.013247
+5146.03,Stanhope St & Fairview Ave,40.709980,-73.911160
+5148.03,Leonard St & Maujer St,40.710369,-73.947060
+5156.05,S 4 St & Rodney St,40.709340,-73.956080
+5159.04,Pike St & Monroe St,40.711731,-73.991930
+5159.07,South St & Pike St,40.709918,-73.991611
+5160.01,Metropolitan Ave & 65 Ln,40.712250,-73.891110
+5164.05,Broadway & Berry St,40.710361,-73.965304
+5167.06,St James Pl & Pearl St,40.711174,-74.000165
+5168.04,Grove St & Fresh Pond Rd,40.710320,-73.899550
+5170.01,Stagg St & Morgan Ave,40.710681,-73.933720
+5175.08,Fulton St & Broadway,40.711066,-74.009447
+5176.04,Bleecker St & Forest Ave,40.710700,-73.905250
+5178.06,Graham Ave & Grand St,40.711863,-73.944024
+5181.04,Cherry St,40.712199,-73.979481
+5184.08,West St & Liberty St,40.711444,-74.014847
+5187.03,Hope St & Union Ave,40.711674,-73.951413
+5190.07,Madison St & Clinton St,40.712690,-73.987763
+5190.09,Clinton St & Cherry St,40.711471,-73.986726
+5195.06,S 4 St & Roebling St,40.710709,-73.959724
+5198.04,Market St & Cherry St,40.710762,-73.994004
+5199.01,65 Ln & Metropolitan Ave,40.712300,-73.893970
+5204.05,S 4 St & Wythe Ave,40.712859,-73.965903
+5207.01,Centre St & Chambers St,40.712733,-74.004607
+5210.01,Powers St & Olive St,40.713230,-73.938940
+5216.04,Barclay St & Church St,40.712912,-74.010202
+5216.06,Vesey St & Church St,40.712220,-74.010472
+5216.07,Vesey St & Greenwich St,40.712547,-74.011131
+5217.03,Amory Ct & Metropolitan Ave,40.713010,-73.909680
+5219.05,Manhattan Ave & Devoe St,40.713532,-73.945987
+5225.02,Flushing Ave & Woodward Ave,40.712460,-73.918730
+5225.04,Metropolitan Ave & Flushing Ave,40.713340,-73.915720
+5230.02,Rutgers St & Henry St,40.713322,-73.990097
+5235.05,S 3 St & Bedford Ave,40.712605,-73.962644
+5235.10,Driggs Ave & S 2 St,40.712628,-73.960575
+5238.05,St James Pl & Oliver St,40.713079,-73.998512
+5241.02,Metropolitan Ave & Vandervoort Ave,40.714290,-73.933230
+5247.10,Reade St & Broadway,40.714505,-74.005628
+5248.05,Eliot Ave & 60 Ln,40.713910,-73.902990
+5250.05,Bushwick Ave & Powers St,40.712477,-73.941000
+5257.01,53 St & Flushing Ave,40.714350,-73.914050
+5259.06,Devoe St & Lorimer St,40.713352,-73.949103
+5262.09,Madison St & Montgomery St,40.713126,-73.984844
+5267.08,Grand St & Havemeyer St,40.712868,-73.956981
+5267.09,Roebling St & N 4 St,40.714690,-73.957390
+5270.05,Pike St & E Broadway,40.714067,-73.992939
+5270.07,Forsyth St & Canal St,40.715816,-73.994224
+5270.09,Market St & Henry St,40.713107,-73.994464
+5273.01,Metropolitan Ave & Stewart Ave,40.714010,-73.927930
+5276.04,S 2 St & Kent Ave,40.714731,-73.966612
+5279.03,Centre St & Worth St,40.714948,-74.002345
+5280.03,Fresh Pond Rd & Eliot Ave,40.714420,-73.900970
+5282.02,Devoe St & Morgan Ave,40.713811,-73.935150
+5288.08,Park Pl & Church St,40.713342,-74.009355
+5288.09,Warren St & W Broadway,40.714740,-74.009106
+5288.12,Murray St & Greenwich St,40.714852,-74.011223
+5289.05,56 St & Arnold Ave,40.714840,-73.909000
+5291.05,Graham Ave & Conselyea St,40.715143,-73.944507
+5294.04,Henry St & Grand St,40.714211,-73.981095
+5297.02,Vesey Pl & River Terrace,40.715338,-74.016584
+5300.05,Metropolitan Ave & Meeker Ave,40.714133,-73.952344
+5300.06,Union Ave & Jackson St,40.716075,-73.952029
+5303.06,Clinton St & Grand St,40.715595,-73.987030
+5303.08,Canal St & Rutgers St,40.714275,-73.989900
+5308.04,Metropolitan Ave & Bedford Ave,40.715348,-73.960241
+5311.08,Division St & Bowery,40.714190,-73.996730
+5321.08,60 Ave & Fresh Pond Rd,40.716930,-73.901980
+5323.06,Sharon St & Olive St,40.715342,-73.938651
+5326.06,Stanton St & Mangin St,40.717821,-73.976289
+5329.03,West St & Chambers St,40.717548,-74.013221
+5329.08,Murray St & West St,40.715030,-74.012460
+5332.10,Jackson St & Leonard St,40.716380,-73.948213
+5335.03,Bialystoker Pl & Delancey St,40.716226,-73.982612
+5335.07,Grand St & Samuel Dickstein Plaza,40.715119,-73.984171
+5340.01,N 7 St & Driggs Ave,40.716967,-73.956388
+5343.10,Allen St & Hester St,40.716060,-73.991910
+5343.11,Orchard St & Grand St,40.717318,-73.990678
+5348.02,Wythe Ave & Metropolitan Ave,40.716887,-73.963198
+5351.03,Bayard St & Baxter St,40.716021,-73.999744
+5351.07,Walker St & Baxter St,40.717411,-73.999573
+5354.01,Morgan Ave & Maspeth Ave,40.716657,-73.936370
+5359.10,Hudson St & Reade St,40.716250,-74.009106
+5359.11,Leonard St & Church St,40.717571,-74.005549
+5359.12,Duane St & Hudson St,40.717030,-74.009250
+5359.13,Church St & Worth St,40.716885,-74.006501
+5360.02,60 St & 60 Rd,40.715922,-73.906014
+5362.08,Withers St & Kingsland Ave,40.717730,-73.940510
+5365.02,Columbia St & Rivington St,40.717400,-73.980166
+5368.03,River Ter & Warren St,40.717599,-74.015880
+5369.01,Grand Ave & 55 St,40.718880,-73.914270
+5371.07,Frost St & Meeker Ave,40.717662,-73.948800
+5374.01,Norfolk St & Broome St,40.717227,-73.988021
+5379.09,Berry St & N 8 St,40.719010,-73.958525
+5379.10,N 6 St & Bedford Ave,40.717452,-73.958509
+5382.06,Grand St & Elizabeth St,40.718822,-73.995960
+5382.07,Forsyth St & Grand St,40.717798,-73.993161
+5388.01,Kent Ave & Grand St,40.716425,-73.965940
+5391.06,Lispenard St & Broadway,40.719392,-74.002472
+5392.04,63 St & 59 Dr,40.718320,-73.901280
+5400.05,Harrison St & Hudson St,40.718710,-74.009001
+5401.03,59 St & 59 Rd,40.717909,-73.908454
+5403.04,Graham Ave & Withers St,40.716981,-73.944859
+5403.05,Graham Ave & Herbert St,40.719293,-73.945004
+5406.02,Rivington St & Ridge St,40.718502,-73.983299
+5406.04,Pitt St & Stanton St,40.719261,-73.981780
+5409.02,Page Pl & Grand Ave,40.717980,-73.918180
+5411.07,Union Ave & N 12 St,40.719240,-73.952420
+5411.08,Driggs Ave & N 9 St,40.718170,-73.955201
+5414.06,Allen St & Rivington St,40.720196,-73.989978
+5414.07,Delancey St & Eldridge St,40.719383,-73.991479
+5419.04,N 5 St & Wythe Ave,40.718389,-73.961501
+5422.04,Howard St & Lafayette St,40.719105,-73.999733
+5422.09,Lafayette St & Grand St,40.720280,-73.998790
+5430.08,Franklin St & W Broadway,40.719116,-74.006667
+5430.10,6 Ave & Walker St,40.719792,-74.005224
+5431.01,60 Pl & Flushing Ave,40.719880,-73.905560
+5433.03,Richardson St & N Henry St,40.719079,-73.942237
+5433.04,Frost St & Debevoise Ave,40.718820,-73.939480
+5436.09,Ave D & E 3 St,40.720828,-73.977932
+5436.11,E Houston St & Columbia St,40.719786,-73.978716
+5440.05,57 St & Grand Ave,40.719210,-73.912400
+5442.05,Bayard St & Leonard St,40.719156,-73.948854
+5442.09,Manhattan Ave & Leonard St,40.720840,-73.948440
+5445.02,Suffolk St & Stanton St,40.720664,-73.985180
+5445.07,Stanton St & Norfolk St,40.720747,-73.986274
+5450.01,N 10 St & Berry St,40.720253,-73.957082
+5450.04,N 12 St & Bedford Ave,40.720798,-73.954847
+5453.01,Rivington St & Chrystie St,40.721101,-73.991925
+5453.05,Forsyth St & Broome St,40.718939,-73.992663
+5453.06,Kenmare St & Elizabeth St,40.720540,-73.994900
+5458.02,N 5 St & Northside Piers,40.719876,-73.963865
+5470.10,Greenwich St & Hubert St,40.721319,-74.010065
+5470.12,North Moore St & Greenwich St,40.720195,-74.010301
+5470.13,Hudson St & N Moore St,40.719888,-74.008627
+5471.04,Grand Ave & 58 Ave,40.720980,-73.907010
+5473.03,Engert Ave & McGuinness Blvd,40.721580,-73.945460
+5473.06,Monitor St & Meeker Ave,40.721226,-73.941845
+5476.03,E 2 St & Ave C,40.720874,-73.980858
+5481.04,Driggs Ave & Lorimer St,40.721791,-73.950415
+5484.09,Allen St & Stanton St,40.722055,-73.989111
+5489.03,Kent Ave & N 7 St,40.720368,-73.961651
+5489.04,N 11 St & Kent Ave,40.722482,-73.959219
+5489.06,N 9 St & Wythe Ave,40.720540,-73.959000
+5492.05,Cleveland Pl & Spring St,40.722104,-73.997249
+5500.02,Grand St & Greene St,40.721700,-74.002381
+5500.07,6 Ave & Canal St,40.722438,-74.005664
+5501.06,Fresh Pond Rd & Flushing Ave,40.721550,-73.902950
+5503.01,Morgan Ave & Lombardy St,40.722260,-73.938890
+5506.10,Ave D & E 8 St,40.723684,-73.975748
+5506.14,E 6 St & Ave D,40.722281,-73.976687
+5509.02,Washington St & Laight St,40.722310,-74.010600
+5510.02,57 Rd & 59 St,40.722490,-73.908540
+5510.05,57 Rd & 58 St,40.722350,-73.912150
+5515.02,E 2 St & Ave B,40.722174,-73.983688
+5515.08,E 4 St & Ave B,40.723347,-73.982659
+5520.09,N 15 St & Wythe Ave,40.724055,-73.955736
+5523.02,Stanton St & Chrystie St,40.722293,-73.991475
+5532.01,Mercer St & Spring St,40.723627,-73.999496
+5539.06,Laight St & Hudson St,40.721854,-74.007718
+5540.06,56 Dr & 61 St,40.723680,-73.904580
+5542.04,Driggs Ave & N Henry St,40.723250,-73.943080
+5545.01,E 7 St & Ave C,40.724129,-73.979013
+5545.04,E 5 St & Ave C,40.722992,-73.979955
+5548.01,58 St & 56 Dr,40.724190,-73.912440
+5550.05,Bedford Ave & Nassau Ave,40.723117,-73.952123
+5550.09,Leonard St & Nassau Ave,40.723957,-73.949844
+5553.03,E 3 St & 1 Ave,40.724677,-73.987834
+5553.10,E 2 St & Ave A,40.723077,-73.985836
+5558.04,Wythe Ave & N 13 St,40.722767,-73.957021
+5561.04,Mott St & Prince St,40.723180,-73.994800
+5561.06,Lafayette St & Jersey St,40.724561,-73.995653
+5569.06,W Broadway & Spring St,40.724947,-74.001659
+5569.07,W Broadway & Watts St,40.723230,-74.003140
+5570.04,Grand Ave & Remsen Pl,40.723530,-73.899670
+5572.07,Van Dam St & Meeker Ave,40.725320,-73.936800
+5575.08,Ave D & E 12 St,40.725806,-73.974225
+5575.13,Ave D & E 10 St,40.725066,-73.975158
+5578.02,Watts St & Greenwich St,40.724055,-74.009660
+5579.02,56 Dr & 59 St,40.724030,-73.908530
+5579.04,55 Dr & Maurice Ave,40.726100,-73.909170
+5581.01,Nassau Ave & Russell St,40.725570,-73.944340
+5584.04,E 6 St & Ave B,40.724537,-73.981854
+5584.05,E 7 St & Ave B,40.725129,-73.981317
+5593.01,E 1 St & 1 Ave,40.723356,-73.988650
+5593.02,E 2 St & 2 Ave,40.725029,-73.990697
+5593.04,E 4 St & 2 Ave,40.726281,-73.989780
+5602.06,Greene St & Prince St,40.725117,-73.999305
+5610.09,6 Ave & Broome St,40.724310,-74.004730
+5611.04,61 St & Borden Ave,40.725580,-73.904170
+5611.05,63 St & Borden Ave,40.726550,-73.903210
+5613.04,Kingsland Ave & Nassau Ave,40.725770,-73.941730
+5616.01,E 9 St & Ave C,40.725213,-73.977688
+5616.08,E 12 St & Ave C,40.727243,-73.976831
+5623.03,Nassau Ave & Newell St,40.724813,-73.947526
+5626.06,E 5 St & Ave A,40.724790,-73.984301
+5626.07,E 7 St & Ave A,40.726218,-73.983799
+5626.13,St Marks Pl & 1 Ave,40.727791,-73.985649
+5626.15,1 Ave & E 6 St,40.726331,-73.986169
+5633.04,Banker St & Meserole Ave,40.726060,-73.956210
+5636.11,Great Jones St,40.727434,-73.993790
+5636.13,E 1 St & Bowery,40.724861,-73.992131
+5644.05,W Broadway & W Houston St,40.726378,-74.000472
+5653.12,Spring St & Hudson St,40.725840,-74.007653
+5656.03,N Henry St & Norman Ave,40.727700,-73.943950
+5659.05,E 10 St & Ave A,40.727408,-73.981420
+5659.11,E 11 St & Ave B,40.727464,-73.979504
+5666.04,Meserole Ave & Manhattan Ave,40.727086,-73.952991
+5666.11,Norman Ave & Leonard St,40.725819,-73.950815
+5669.10,St Marks Pl & 2 Ave,40.728419,-73.987140
+5669.12,E 6 St & 2 Ave,40.727379,-73.988408
+5676.04,Calyer St & West St,40.726930,-73.958630
+5679.05,Mercer St & Bleecker St,40.727064,-73.996621
+5679.08,Bleecker St & Crosby St,40.726156,-73.995102
+5687.04,MacDougal St & Prince St,40.727103,-74.002971
+5687.11,King St & Varick St,40.727897,-74.005363
+5688.02,64 St & 53 Dr,40.728970,-73.901150
+5696.03,Pier 40 - Hudson River Park,40.727714,-74.011296
+5703.13,Ave A & E 11 St,40.728547,-73.981759
+5709.04,Lorimer St & Calyer St,40.727950,-73.954140
+5712.03,Cooper Square & Astor Pl,40.729515,-73.990753
+5712.12,E 5 St & Cooper Sq,40.727690,-73.990993
+5721.01,Sullivan St & Washington Sq,40.730477,-73.999061
+5721.07,Thompson St & Bleecker St,40.728401,-73.999688
+5721.14,LaGuardia Pl & W 3 St,40.729170,-73.998102
+5730.08,Greenwich St & W Houston St,40.728846,-74.008591
+5731.03,Maurice Ave & 53 Dr,40.730280,-73.904210
+5736.09,E 14 St & Ave B,40.729387,-73.977724
+5743.02,Calyer St & Jewel St,40.729840,-73.948390
+5746.02,E 10 St & 2 Ave,40.729708,-73.986598
+5746.14,E 11 St & 1 Ave,40.729538,-73.984267
+5752.07,Milton St & Franklin St,40.729060,-73.957790
+5752.09,Greenpoint Ave & West St,40.729803,-73.959099
+5755.01,Washington Pl & Broadway,40.729039,-73.994046
+5755.14,University Pl & E 8 St,40.731437,-73.994903
+5755.15,Washington Pl & Greene St,40.729806,-73.995464
+5763.03,Carmine St & 6 Ave,40.730386,-74.002150
+5764.02,65 Pl & 53 Ave,40.731450,-73.900220
+5769.06,Ave C & E 16 St,40.729848,-73.974552
+5772.05,Morton St & Greenwich St,40.731150,-74.008870
+5779.08,1 Ave & E 16 St,40.732219,-73.981656
+5779.09,E 13 St & Ave A,40.729667,-73.980680
+5779.10,E 14 St & 1 Ave,40.731393,-73.982867
+5779.11,Ave A & E 14 St,40.730311,-73.980472
+5785.05,Greenpoint Ave & Manhattan Ave,40.730260,-73.953940
+5785.10,Kent St & McGuinness Blvd,40.731240,-73.951610
+5788.12,E 12 St & 3 Ave,40.732233,-73.988900
+5788.13,Lafayette St & E 8 St,40.730207,-73.991026
+5788.15,4 Ave & E 12 St,40.732647,-73.990110
+5788.16,E 11 St & 3 Ave,40.731270,-73.988490
+5794.05,India St Pier,40.731735,-73.961239
+5797.01,MacDougal St & Washington Sq,40.732264,-73.998522
+5805.05,Barrow St & Hudson St,40.731724,-74.006744
+5805.07,7 Ave S & Bleecker St,40.732139,-74.003638
+5806.01,53 Ave & 62 St,40.731690,-73.901590
+5820.08,E 13 St & 2 Ave,40.731539,-73.985302
+5826.02,India St & Manhattan Ave,40.732322,-73.955086
+5829.12,E 11 St & Broadway,40.732618,-73.991580
+5838.09,Washington Pl & 6 Ave,40.732241,-74.000264
+5845.02,Woodhaven Blvd & Hoffman Dr,40.733030,-73.871000
+5847.01,Christopher St & Greenwich St,40.732916,-74.007114
+5847.06,W 10 St & Washington St,40.733424,-74.008515
+5847.08,Washington St & Barrow St,40.731911,-74.008769
+5851.01,Greenpoint Ave & Monitor St,40.732240,-73.943830
+5854.09,1 Ave & E 18 St,40.733812,-73.980544
+5854.10,Stuyvesant Walk & 1 Ave Loop,40.732340,-73.978984
+5860.02,Green St & McGuinness Blvd,40.733960,-73.952040
+5863.07,E 15 St & 3 Ave,40.734232,-73.986923
+5869.04,Huron St & Franklin St,40.732660,-73.958260
+5872.10,E 9 St & 5 Ave,40.732759,-73.995817
+5878.02,60 Ave & Junction Blvd,40.734660,-73.865010
+5880.02,W 4 St & 7 Ave S,40.734011,-74.002939
+5881.01,Tyler Ave & Maurice Ave,40.733940,-73.901280
+5883.06,Van Dam St & Greenpoint Ave,40.734436,-73.937908
+5886.13,E 20 St & FDR Dr,40.733209,-73.975681
+5887.03,Queens Blvd & 56 Ave,40.734810,-73.874310
+5896.01,E 17 St & 2 Ave,40.734312,-73.983725
+5902.07,Eagle St & Manhattan Ave,40.735217,-73.954926
+5905.12,Broadway & E 14 St,40.734546,-73.990741
+5905.14,University Pl & E 14 St,40.734814,-73.992085
+5914.03,W 11 St & 6 Ave,40.735324,-73.998004
+5914.08,Greenwich Ave & Charles St,40.735238,-74.000271
+5917.02,Bradley Ave & Greenpoint Ave,40.735659,-73.934788
+5920.03,94 St & 57 Ave,40.736280,-73.867520
+5922.04,Greenwich St & Perry St,40.734980,-74.006970
+5922.07,Perry St & Bleecker St,40.735354,-74.004831
+5922.08,Bank St & Hudson St,40.736529,-74.006180
+5923.02,51 Ave & 61 St,40.735680,-73.903870
+5929.01,E 23 St & 1 Ave,40.736502,-73.978095
+5938.01,E 19 St & 3 Ave,40.736245,-73.984738
+5938.11,E 16 St & Irving Pl,40.735367,-73.987974
+5944.01,Franklin St & Dupont St,40.735640,-73.958660
+5945.01,60 Ave & Otis Ave,40.737150,-73.856140
+5947.04,W 13 St & 5 Ave,40.735445,-73.994310
+5947.06,E 15 St & 5 Ave,40.736592,-73.992949
+5953.03,97 St & 57 Ave,40.737270,-73.864150
+5955.12,Perry St & Greenwich Ave,40.735918,-74.000939
+5956.04,64 St & 51 Ave,40.735770,-73.901840
+5956.05,50 Ave & 65 St,40.737070,-73.900770
+5962.04,56 Ave & 92 St,40.736490,-73.869950
+5964.01,Bank St & Washington St,40.736197,-74.008592
+5971.08,E 20 St & 2 Ave,40.735877,-73.982050
+5971.09,E 22 St & 2 Ave,40.737169,-73.981225
+5977.01,McGuinness Blvd & Eagle St,40.735550,-73.952840
+5980.10,E 17 St & Broadway,40.737006,-73.990134
+5980.11,Broadway & E 19 St,40.738290,-73.990060
+5983.04,43 St & 50 Ave,40.737872,-73.922641
+5987.03,99 St & 58 Ave,40.737610,-73.859590
+5989.02,W 15 St & 6 Ave,40.738046,-73.996430
+5992.02,36 St & Hunters Point Ave,40.737817,-73.930241
+5995.07,56 Ave & Junction Blvd,40.737160,-73.866250
+5997.10,W 12 St & Hudson St,40.737530,-74.005589
+5998.09,61 St & Laurel Hill Blvd,40.738800,-73.903380
+6001.01,Borden Ave & Review Ave,40.738663,-73.940938
+6004.06,E 27 St & 1 Ave,40.739445,-73.976806
+6004.07,E 25 St & 1 Ave,40.738176,-73.977387
+6005.04,55 Ave & 90 St,40.736760,-73.873180
+6013.12,Gramercy Park N & Gramercy Park E,40.737950,-73.985090
+6014.01,St James Ave & 51 Ave,40.738130,-73.881040
+6016.06,48 St & 50 Ave,40.737370,-73.918030
+6019.04,Ash St & Manhattan Ave,40.738095,-73.954867
+6020.02,Waldron St & 108 St,40.739160,-73.852600
+6022.04,E 16 St & 5 Ave,40.737262,-73.992390
+6025.08,39 St & 50 Ave,40.738249,-73.927375
+6028.01,57 Ave & 98 Pl,40.738020,-73.861030
+6030.04,W 13 St & 7 Ave,40.737815,-73.999947
+6030.06,W 15 St & 7 Ave,40.739355,-73.999318
+6033.01,31 Pl & Hunters Point Ave,40.740214,-73.935370
+6037.02,53 Ave & 94 St,40.739210,-73.868870
+6039.06,Washington St & Gansevoort St,40.739323,-74.008119
+6046.02,E 25 St & 2 Ave,40.739126,-73.979738
+6047.03,51 Ave & Van Loon St,40.738320,-73.879130
+6053.01,Corona Ave & 111 St,40.740800,-73.849780
+6055.08,E 20 St & Park Ave,40.738274,-73.987520
+6056.02,Queens Blvd & Albion Ave,40.738560,-73.885530
+6058.08,44 St & 48 Ave,40.739414,-73.921320
+6062.03,103 St & Martense Ave,40.740460,-73.856500
+6064.08,W 18 St & 6 Ave,40.739713,-73.994564
+6067.01,48 Ave & 37 St,40.740347,-73.928861
+6070.05,55 Ave & 97 Pl,40.738920,-73.863670
+6072.06,Greenwich Ave & 8 Ave,40.739017,-74.002638
+6072.11,8 Ave & W 16 St,40.740983,-74.001702
+6076.02,30 St & 48 Ave,40.741327,-73.937999
+6079.03,1 Ave & E 30 St,40.741444,-73.975361
+6080.07,90 St & 51 Ave,40.739370,-73.874110
+6086.02,Borden Ave & 25 St,40.739614,-73.945151
+6089.07,Lexington Ave & E 24 St,40.740259,-73.984092
+6089.08,Lexington Ave & E 26 St,40.741459,-73.983293
+6089.11,E 26 St & 3 Ave,40.740693,-73.981606
+6090.03,South Railroad Ave & Broadway,40.741000,-73.880270
+6092.01,47 Ave & 48 St,40.740860,-73.917080
+6096.01,Van Cleef St & 108 St,40.740960,-73.853570
+6098.02,W 20 St & 5 Ave,40.739730,-73.991040
+6098.10,Broadway & E 21 St,40.739888,-73.989586
+6099.02,76 St & 45 Ave,40.741100,-73.888370
+6101.11,48 Ave & 41 St,40.739860,-73.924003
+6104.01,55 Ave & Center Blvd,40.740288,-73.960697
+6105.02,100 St & Lewis Ave,40.739880,-73.860120
+6107.08,W 17 St & 7 Ave,40.740564,-73.998526
+6108.03,69 St & 43 Ave,40.741790,-73.895640
+6110.01,34 St & 48 Ave,40.740821,-73.931472
+6113.07,51 Ave & Junction Blvd,40.740870,-73.867720
+6115.06,Hudson St & W 13 St,40.740057,-74.005274
+6115.09,W 15 St & 10 Ave,40.742754,-74.007474
+6116.03,61 St & Queens Blvd,40.740910,-73.902730
+6119.01,49 Ave & 27 St,40.741130,-73.942518
+6122.09,2 Ave & E 29 St,40.741724,-73.978093
+6123.02,Corona Ave & 90 St,40.741540,-73.874840
+6128.04,49 Ave & 21 St,40.742520,-73.948852
+6131.10,E 24 St & Park Ave S,40.740964,-73.986022
+6131.12,Madison Ave & E 26 St,40.742685,-73.986713
+6131.13,E 27 St & Park Ave S,40.742752,-73.984716
+6132.01,82 St & Broadway,40.742810,-73.882960
+6134.03,Greenpoint Ave & 47 St,40.742400,-73.918080
+6134.13,44 St & Greenpoint Ave,40.741120,-73.921037
+6137.04,5 St & 51 Ave,40.742374,-73.956600
+6138.02,Martense Ave & 108 St,40.742140,-73.854180
+6138.07,108 St & 52 Ave,40.743101,-73.854669
+6140.05,W 21 St & 6 Ave,40.741740,-73.994156
+6141.02,72 St & Woodside Ave,40.742880,-73.892830
+6143.01,36 St & 47 Ave,40.742218,-73.929352
+6143.05,39 St & 47 Ave,40.742156,-73.926626
+6146.01,99 St & 50 Ave,40.742780,-73.862260
+6148.02,W 17 St & 8 Ave,40.741776,-74.001497
+6149.02,65 Pl & Woodside Ave,40.743340,-73.899030
+6151.03,47 Ave & 31 St,40.743000,-73.935610
+6155.03,Corona Ave & 92 St,40.742400,-73.872510
+6157.04,10 Ave & W 14 St,40.741982,-74.008316
+6158.02,Queens Blvd & 56 St,40.741930,-73.909130
+6158.06,57 St & 43 Ave,40.743240,-73.908000
+6164.09,Lexington Ave & E 29 St,40.743116,-73.982154
+6165.06,Whitney Ave & Ketcham Pl,40.742490,-73.878090
+6167.03,51 St & Queens Blvd,40.742900,-73.913950
+6170.02,Vernon Blvd & 50 Ave,40.742327,-73.954117
+6170.09,Jackson Ave & 49 Ave,40.742930,-73.952037
+6171.02,111 St & 53 Ave,40.743360,-73.851290
+6173.08,Broadway & W 25 St,40.742869,-73.989186
+6174.03,79 St & Woodside Ave,40.743640,-73.886220
+6176.11,40 St & Queens Blvd,40.743540,-73.924352
+6179.07,Center Blvd & 51 Ave,40.743366,-73.959607
+6180.05,51 Ave & Alstyne Ave,40.743110,-73.857150
+6182.02,W 20 St & 7 Ave,40.742388,-73.997262
+6183.03,Woodside Ave & 69 St,40.742800,-73.895840
+6185.04,33 St & 47 Ave,40.742830,-73.932100
+6185.07,33 St & Queens Blvd,40.744365,-73.931724
+6188.04,Corona Ave & 98 St,40.744480,-73.865160
+6190.03,W 18 St & 9 Ave,40.743534,-74.003676
+6190.08,9 Ave & W 18 St,40.743174,-74.003664
+6191.04,62 St & 43 Ave,40.742610,-73.903000
+6191.06,61 St & Woodside Ave,40.745010,-73.903600
+6194.06,29 St & Skillman Ave,40.744831,-73.938411
+6197.08,E 33 St & 1 Ave,40.743227,-73.974498
+6197.11,2 Ave & E 31 St,40.742990,-73.977110
+6198.03,Forley St & Lamont Ave,40.744630,-73.873860
+6200.03,53 St & Roosevelt Ave,40.744620,-73.911430
+6203.02,Jackson Ave & 46 Rd,40.745248,-73.947333
+6206.08,E 30 St & Park Ave S,40.744449,-73.983035
+6207.06,Judge St & Britton Ave,40.744540,-73.881120
+6209.05,43 Ave & 47 St,40.744806,-73.917290
+6209.08,46 St & Queens Blvd,40.743498,-73.918605
+6212.04,48 Ave & 5 St,40.744363,-73.955873
+6212.08,Vernon Blvd & 47 Rd,40.744907,-73.953457
+6215.04,W 25 St & 6 Ave,40.743954,-73.991449
+6215.07,W 27 St & 6 Ave,40.745260,-73.990620
+6216.01,74 St & Woodside Ave,40.743250,-73.890790
+6218.04,39 St & Queens Blvd,40.744310,-73.926010
+6222.04,Corona Ave & 102 St,40.744190,-73.861900
+6224.03,W 22 St & 8 Ave,40.744751,-73.999154
+6224.05,W 20 St & 8 Ave,40.743453,-74.000040
+6225.03,41 Ave & 67 St,40.744460,-73.897640
+6227.02,31 St & Thomson Ave,40.744697,-73.935404
+6230.02,1 Ave & E 38 St,40.746202,-73.971822
+6230.04,FDR Drive & E 35 St,40.744219,-73.971212
+6231.01,46 Ave & Junction Blvd,40.743990,-73.867810
+6233.04,Pier 61 at Chelsea Piers,40.746872,-74.008210
+6233.05,W 16 St & The High Line,40.743349,-74.006818
+6234.03,Woodside Ave & Roosevelt Ave,40.745490,-73.906050
+6234.08,59 St & 41 Ave,40.744577,-73.905986
+6237.01,47 Ave & Skillman Ave,40.743752,-73.941765
+6239.08,E 31 St & 3 Ave,40.743943,-73.979661
+6240.05,Elmhurst Ave & Forley St,40.746150,-73.877630
+6242.10,51 St & 43 Ave,40.744510,-73.914120
+6245.08,46 Rd & 11 St,40.745805,-73.950752
+6248.08,5 Ave & E 30 St,40.745985,-73.986295
+6249.02,41 Ave & 80 St,40.745860,-73.885390
+6251.06,43 Ave & 42 St,40.745347,-73.921942
+6254.06,Center Blvd & 48 Ave,40.745038,-73.957539
+6255.02,49 Ave & 108 St,40.745350,-73.855800
+6257.03,W 24 St & 7 Ave,40.744876,-73.995299
+6257.06,W 27 St & 7 Ave,40.746650,-73.993920
+6258.02,72 St & Broadway,40.747510,-73.893720
+6258.03,72 St & 41 Ave,40.744800,-73.893770
+6260.04,36 St & Queens Blvd,40.744080,-73.929010
+6264.06,National St & 45 Ave,40.745820,-73.864330
+6266.06,9 Ave & W 22 St,40.745497,-74.001971
+6267.08,65 St & Roosevelt Ave,40.745890,-73.899150
+6273.03,Case St & 94 St,40.746190,-73.871930
+6276.02,Woodside Ave & 55 St,40.746790,-73.908930
+6276.05,Skillman Ave & 54 St,40.745502,-73.909887
+6278.05,Davis St & Jackson Ave,40.745627,-73.945661
+6280.12,E 32 St & Park Ave,40.745712,-73.981948
+6281.01,Gleane St & Britton Ave,40.746460,-73.879960
+6283.05,48 St & Skillman Ave,40.746229,-73.916163
+6286.02,46 Ave & 5 St,40.747310,-73.954510
+6287.02,111 St & 49 Ave,40.746120,-73.852720
+6289.06,Broadway & W 29 St,40.746201,-73.988557
+6290.06,41 Ave & 77 St,40.745570,-73.888200
+6290.13,79 St & Roosevelt Ave,40.747180,-73.886750
+6292.03,43 Ave & 40 St,40.745620,-73.924020
+6295.07,47 Ave & 104 St,40.745800,-73.859450
+6297.07,8 Ave & W 27 St,40.747968,-73.996637
+6297.08,W 25 St & 8 Ave,40.746500,-73.997326
+6298.04,69 St & 38 Ave,40.746945,-73.896503
+6300.04,Skillman Ave & 43 Ave,40.746538,-73.932158
+6303.02,1 Ave & E 42 St,40.748758,-73.970127
+6304.04,98 St & 41 Ave,40.747730,-73.866490
+6306.01,W 20 St & 10 Ave,40.745686,-74.005141
+6306.06,W 22 St & 10 Ave,40.746920,-74.004519
+6306.07,W 20 St & 11 Ave,40.746745,-74.007756
+6307.07,61 St & 39 Ave,40.747100,-73.902800
+6310.06,27 St & Hunter St,40.748500,-73.941275
+6313.10,Lexington Ave & E 36 St,40.747574,-73.978801
+6314.02,Elmhurst Ave & Roosevelt Ave,40.748640,-73.876190
+6314.09,Benham St & Roosevelt Ave,40.748410,-73.875100
+6316.05,39 Dr & 52 St,40.747320,-73.911970
+6319.01,45 Rd & 11 St,40.747086,-73.949772
+6319.03,44 Dr & 21 St,40.748036,-73.946705
+6319.04,11 St & 44 Rd,40.749207,-73.949373
+6319.07,45 Ave & 21 St,40.747371,-73.947773
+6322.01,E 33 St & 5 Ave,40.747659,-73.984907
+6323.04,84 St & Roosevelt Ave,40.747970,-73.882040
+6323.11,Ithaca St & Baxter Ave,40.746380,-73.883220
+6325.01,43 St & Skillman Ave,40.746927,-73.920825
+6329.06,47 Ave & 109 St,40.747130,-73.855020
+6331.01,W 31 St & 7 Ave,40.749156,-73.991600
+6332.06,74 St & 37 Ave,40.749080,-73.891720
+6332.10,Broadway & 74 St,40.746530,-73.891210
+6334.03,Skillman Ave & Honeywell St,40.747148,-73.929024
+6337.09,103 St & 41 Ave,40.748750,-73.862850
+6339.06,W 25 St & 9 Ave,40.747833,-74.000572
+6340.09,37 Ave & 63 St,40.748930,-73.899810
+6346.07,Warren St & Roosevelt Ave,40.749190,-73.870540
+6349.03,39 Ave & 56 St,40.748380,-73.906990
+6352.01,44 Dr & Jackson Ave,40.747182,-73.943264
+6356.01,87 St & Roosevelt Ave,40.748250,-73.879360
+6358.05,48 St & Barnett Ave,40.750016,-73.915409
+6361.03,9 St & 44 Rd,40.749660,-73.952100
+6364.07,6 Ave & W 33 St,40.749013,-73.988484
+6364.10,6 Ave & W 34 St,40.749640,-73.988050
+6365.10,79 St & 37 Ave,40.749370,-73.887140
+6371.03,42 Ave & 108 St,40.749440,-73.857920
+6373.07,W 30 St & 8 Ave,40.749653,-73.995208
+6374.05,71 St & 37 Ave,40.748800,-73.894510
+6379.03,1 Ave & E 44 St,40.750020,-73.969053
+6380.10,39 Ave & 99 St,40.749620,-73.866770
+6382.05,W 26 St & 10 Ave,40.749718,-74.002950
+6383.06,60 St & 37 Ave,40.749520,-73.902650
+6389.09,E 39 St & Lexington Ave,40.749499,-73.977292
+6390.05,93 St & Roosevelt Ave,40.748880,-73.873680
+6392.02,39 Ave & 54 St,40.748910,-73.908990
+6395.01,21 St & 43 Ave,40.750525,-73.945948
+6398.06,W 37 St & 5 Ave,40.750380,-73.983390
+6398.08,E 35 St & Madison Ave,40.748480,-73.982556
+6399.06,86 St & 37 Ave,40.750000,-73.880620
+6401.01,43 St & 37 Ave,40.750181,-73.919998
+6401.03,39 Ave & 45 St,40.749478,-73.918265
+6405.03,43 Ave & 111 St,40.749550,-73.854640
+6408.08,75 St & 35 Ave,40.750910,-73.891110
+6414.07,Roosevelt Ave & 104 St,40.749840,-73.861560
+6416.06,W 29 St & 9 Ave,40.750073,-73.998393
+6417.04,65 St & 35 Ave,40.750530,-73.897700
+6417.11,65 St & Broadway,40.749372,-73.897388
+6422.08,E 43 St & 2 Ave,40.750224,-73.971214
+6422.09,E 44 St & 2 Ave,40.751184,-73.971387
+6423.03,99 St & 38 Ave,40.750550,-73.867250
+6425.04,11 Ave & W 27 St,40.751396,-74.005226
+6426.05,57 St & 37 Ave,40.750480,-73.905130
+6429.01,Queens Plaza North & Crescent St,40.751102,-73.940737
+6432.08,Park Ave & E 41 St,40.751581,-73.977910
+6432.09,Park Ave & E 42 St,40.751873,-73.977706
+6432.11,E 40 St & Park Ave,40.750756,-73.978326
+6433.01,92 St & 37 Ave,40.750850,-73.875090
+6435.02,48 St & 37 Ave,40.751555,-73.915026
+6435.03,50 St & Barnett Ave,40.750098,-73.913497
+6438.04,11 St & 43 Ave,40.751907,-73.947912
+6438.05,11 St & 43 Ave,40.751770,-73.948210
+6441.01,Broadway & W 36 St,40.750977,-73.987654
+6441.02,Broadway & W 37 St,40.751726,-73.987535
+6441.06,W 37 St & Broadway,40.752271,-73.987706
+6442.08,81 St & 35 Ave,40.751790,-73.885680
+6448.07,111 St & Roosevelt Ave,40.751470,-73.855700
+6450.05,8 Ave & W 31 St,40.750585,-73.994685
+6450.12,8 Ave & W 33 St,40.751551,-73.993934
+6451.07,34 Ave & 74 St,40.752970,-73.892360
+6453.02,34 St & 38 Ave,40.752443,-73.929737
+6457.06,104 St & 38 Ave,40.751380,-73.862420
+6459.04,10 Ave & W 28 St,40.750664,-74.001768
+6459.07,W 30 St & 10 Ave,40.752694,-74.002353
+6460.06,62 St & 34 Ave,40.752010,-73.899860
+6462.05,40 Ave & Crescent St,40.753599,-73.937956
+6462.09,29 St & 40 Ave,40.752170,-73.935880
+6462.19,28 St & 41 Ave,40.751047,-73.937970
+6464.08,E 45 St & 3 Ave,40.752554,-73.972826
+6464.09,E 44 St & Lexington Ave,40.752643,-73.974996
+6465.04,95 St & 35 Ave,40.753010,-73.872660
+6468.01,54 St & 37 Ave,40.750980,-73.907990
+6471.02,21 St & Queens Plaza North,40.753260,-73.943358
+6474.11,E 40 St & 5 Ave,40.752062,-73.981632
+6475.07,86 St & 35 Ave,40.752300,-73.880930
+6483.06,W 36 St & 7 Ave,40.752149,-73.989539
+6486.07,38 St & Northern Blvd,40.752372,-73.925384
+6490.02,108 St & 39 Ave,40.751650,-73.859150
+6492.04,W 33 St & 10 Ave,40.753773,-73.999376
+6492.08,9 Ave & W 33 St,40.752568,-73.996765
+6493.03,34 Ave & 71 St,40.752570,-73.895380
+6495.17,31 St & Northern Blvd,40.751870,-73.933493
+6498.09,E 47 St & 1 Ave,40.752069,-73.967844
+6498.10,E 47 St & 2 Ave,40.753231,-73.970325
+6499.06,100 St & 37 Ave,40.752430,-73.867170
+6502.01,55 St & Northern Blvd,40.753260,-73.905850
+6509.07,92 St & 35 Ave,40.752900,-73.875360
+6511.03,50 St & Northern Blvd,40.753441,-73.912402
+6514.08,Vernon Blvd & 41 Rd,40.755243,-73.948568
+6515.01,Mets Plaza at Citi Field,40.755210,-73.846720
+6517.08,W 42 St & 6 Ave,40.754920,-73.984550
+6518.13,34 Ave & 83 St,40.753935,-73.883901
+6520.06,43 St & 35 Ave,40.754139,-73.919543
+6520.07,42 Pl & Northern Blvd,40.753091,-73.920603
+6524.01,114 St & 39 Ave,40.753200,-73.853000
+6524.09,37 Ave & 113 St,40.754750,-73.854900
+6526.01,W 35 St & 8 Ave,40.752762,-73.992805
+6526.05,8 Ave & W 38 St,40.754610,-73.991770
+6527.07,75 St & Northern Blvd,40.754730,-73.891800
+6529.02,37 Ave & 35 St,40.753111,-73.927992
+6532.06,E 51 St & 1 Ave,40.754557,-73.965930
+6533.02,37 Ave & 106 St,40.753970,-73.862000
+6535.04,W 34 St & Hudson Blvd E,40.755167,-74.000599
+6536.02,62 St & Northern Blvd,40.754176,-73.900318
+6538.11,38 Ave & 29 St,40.754730,-73.933670
+6541.03,E 48 St & 3 Ave,40.754601,-73.971879
+6542.05,99 St & 35 Ave,40.754040,-73.868870
+6545.07,Broadway & 51 St,40.754164,-73.908906
+6551.02,W 44 St & 5 Ave,40.755003,-73.980144
+6551.11,E 43 St & Madison Ave,40.753547,-73.978966
+6552.07,34 Ave & 89 St,40.754370,-73.878330
+6554.05,34 Ave & 48 St,40.753880,-73.914952
+6560.01,Broadway & W 41 St,40.755136,-73.986580
+6560.14,W 40 St & 7 Ave,40.754818,-73.988154
+6560.15,Broadway & W 38 St,40.752973,-73.987349
+6561.01,81 St & 34 Ave,40.753740,-73.886040
+6563.12,35 Ave & 37 St,40.755733,-73.923661
+6566.01,Southpoint Park,40.753702,-73.958652
+6567.03,111 St & 37 Ave,40.753970,-73.857480
+6569.07,W 36 St & 9 Ave,40.754623,-73.995168
+6569.08,W 35 St & Dyer Ave,40.754692,-73.997402
+6569.09,W 35 St & 9 Ave,40.754145,-73.996089
+6570.06,72 St & Northern Blvd,40.754730,-73.894580
+6572.08,36 Ave & 31 St,40.756513,-73.929575
+6575.03,E 51 St & 2 Ave,40.755293,-73.967641
+6576.07,102 St & 34 Ave,40.755840,-73.866210
+6578.01,W 34 St & 11 Ave,40.755942,-74.002116
+6579.03,58 St & 32 Ave,40.755740,-73.903427
+6581.14,24 St & 38 Ave,40.756351,-73.936515
+6584.12,E 47 St & Park Ave,40.755103,-73.974987
+6585.11,34 Ave & Junction Blvd,40.755020,-73.872850
+6587.04,Broadway & 49 St,40.755389,-73.911517
+6593.14,W 43 St & 6 Ave,40.755273,-73.983169
+6593.15,6 Ave & W 45 St,40.756951,-73.982631
+6594.02,85 St & Northern Blvd,40.756010,-73.882660
+6596.10,34 Ave & 45 St,40.754795,-73.917014
+6599.01,Roosevelt Island Tramway,40.757284,-73.953600
+6602.03,W 41 St & 8 Ave,40.756405,-73.990026
+6602.05,W 42 St & 8 Ave,40.757570,-73.990985
+6603.06,32 Ave & 77 St,40.757270,-73.890240
+6603.07,78 St & Northern Blvd,40.754990,-73.889050
+6605.08,34 St & 35 Ave,40.756933,-73.926223
+6608.09,E 54 St & 1 Ave,40.756265,-73.964179
+6609.03,34 Ave & 108 St,40.756140,-73.860840
+6611.02,W 37 St & 10 Ave,40.756604,-73.997901
+6611.07,Hudson Blvd W & W 36 St,40.756765,-73.999714
+6612.09,71 St & 32 Ave,40.756750,-73.895950
+6614.01,28 St & 36 Ave,40.757186,-73.932719
+6617.02,E 53 St & 3 Ave,40.757632,-73.969306
+6617.09,E 53 St & Lexington Ave,40.758281,-73.970694
+6618.02,100 St & Northern Blvd,40.757480,-73.868430
+6621.06,31 Ave & 57 St,40.757357,-73.904726
+6626.01,E 48 St & 5 Ave,40.757246,-73.978059
+6626.11,W 48 St & Rockefeller Plaza,40.757769,-73.979294
+6627.12,93 St & Northern Blvd,40.756400,-73.875040
+6629.06,48 St & Broadway,40.755763,-73.912715
+6633.01,Shea Rd & Boat Basin Pl,40.757770,-73.848870
+6636.04,32 Ave & 84 St,40.757930,-73.884010
+6638.01,34 Ave & 38 St,40.756913,-73.921631
+6638.08,34 Ave & 38 St,40.757170,-73.921750
+6642.08,34 Ave & 113 St,40.756960,-73.856120
+6644.07,W 42 St & Dyer Ave,40.758985,-73.993800
+6644.08,9 Ave & W 39 St,40.756404,-73.994101
+6645.06,32 Ave & 75 St,40.757040,-73.892400
+6650.07,E 55 St & 2 Ave,40.757973,-73.966033
+6651.01,104 St & Northern Blvd,40.757550,-73.864540
+6654.05,31 Ave & 61 St,40.757525,-73.901614
+6656.05,21 St & 38 Ave,40.757631,-73.939122
+6659.01,E 51 St & Lexington Ave,40.757148,-73.972078
+6659.03,E 53 St & Madison Ave,40.759711,-73.974023
+6659.09,Madison Ave & E 51 St,40.758630,-73.975130
+6659.10,E 50 St & Park Ave,40.757334,-73.974235
+6660.05,99 St & 32 Ave,40.758960,-73.869760
+6660.07,96 St & Northern Blvd,40.757120,-73.872200
+6662.01,49 St & 31 Ave,40.758057,-73.909831
+6662.09,51 St & Hobart St,40.757672,-73.907699
+6664.05,40 Ave & 9 St,40.757420,-73.945133
+6667.04,W 47 St & 6 Ave,40.758397,-73.982550
+6668.06,90 St & 32 Ave,40.758360,-73.878240
+6670.03,43 St & Broadway,40.757728,-73.916637
+6676.02,W 45 St & 8 Ave,40.759291,-73.988597
+6677.03,32 Ave & 81 St,40.757630,-73.886820
+6679.11,35 St & 34 Ave,40.758058,-73.924275
+6682.03,E 58 St & 1 Ave (NE Corner),40.758924,-73.962262
+6682.08,E 60 St & York Ave,40.759107,-73.959223
+6683.01,112 St & Northern Blvd,40.757880,-73.857630
+6686.07,72 St & 31 Ave,40.758400,-73.895310
+6688.01,Crescent St & 35 Ave,40.759628,-73.932146
+6691.11,E 56 St & 3 Ave,40.759345,-73.967597
+6692.03,104 St & 32 Ave,40.759510,-73.864910
+6700.01,W 52 St & 5 Ave,40.759923,-73.976485
+6700.14,W 51 St & Rockefeller Plaza,40.759738,-73.978116
+6701.05,Jackson Mill Rd & 93 St,40.758740,-73.875350
+6703.06,46 St & 30 Rd,40.760720,-73.910989
+6708.04,Broadway & W 48 St,40.760177,-73.984868
+6709.01,31 Ave & 84 St,40.759470,-73.884310
+6709.05,31 Ave & 86 St,40.759580,-73.882190
+6711.13,Steinway St & Broadway,40.759058,-73.918975
+6717.06,9 Ave & W 45 St,40.760193,-73.991255
+6718.02,77 St & 31 Ave,40.758860,-73.890810
+6720.07,34 Ave & 31 St,40.759604,-73.927144
+6723.10,E 58 St & 1 Ave (NW Corner),40.759125,-73.962658
+6724.01,107 St & 32 Ave,40.759960,-73.862240
+6726.01,11 Ave & W 41 St,40.760301,-73.998842
+6727.02,30 Ave & 70 St,40.760130,-73.897410
+6729.02,21 St & 36 Ave,40.760185,-73.936273
+6732.01,E 56 St & Madison Ave,40.761573,-73.972628
+6733.01,99 St & Astoria Blvd,40.761960,-73.870420
+6735.03,50 St & 30 Ave,40.760083,-73.907107
+6737.03,36 Ave & 10 St,40.761438,-73.941126
+6740.01,W 52 St & 6 Ave,40.761330,-73.979820
+6740.10,W 51 St & 6 Ave,40.760660,-73.980420
+6741.03,91 St & 31 Ave,40.760220,-73.877740
+6743.06,Newton Rd & 44 St,40.759570,-73.914268
+6747.06,W 49 St & 8 Ave,40.762272,-73.987882
+6747.07,8 Ave & W 49 St,40.761712,-73.986551
+6748.04,82 St & 30 Ave,40.761090,-73.886320
+6750.16,35 St & Broadway,40.760339,-73.922243
+6753.08,1 Ave & E 62 St,40.761227,-73.960940
+6756.01,W 43 St & 10 Ave,40.760094,-73.994618
+6756.05,W 44 St & 11 Ave,40.762009,-73.996975
+6757.03,73 St & 25 Ave,40.762050,-73.895000
+6759.15,Crescent St & 34 Ave,40.761080,-73.930562
+6762.02,E 58 St & 3 Ave,40.760958,-73.967245
+6763.08,31 Ave & 103 St,40.761340,-73.866660
+6765.01,12 Ave & W 40 St,40.760875,-74.002777
+6766.03,Bulova Ave & Brooklyn Queens Expressway W,40.762507,-73.902534
+6771.13,W 54 St & 6 Ave,40.761865,-73.977242
+6772.11,30 Ave & 96 St,40.760860,-73.873080
+6774.13,30 Ave & 47 St,40.761294,-73.909562
+6779.05,Broadway & W 53 St,40.763441,-73.982681
+6779.07,W 51 St & 7 Ave,40.761670,-73.982560
+6780.06,87 St & 30 Ave,40.761560,-73.881670
+6782.01,31 Ave & Steinway St,40.761149,-73.917007
+6786.02,W 47 St & 9 Ave,40.761530,-73.990070
+6787.02,30 Ave & 80 St,40.761090,-73.888380
+6789.20,31 St & Broadway,40.762110,-73.925230
+6793.01,Ditmars Blvd & 31 Dr,40.761380,-73.860350
+6795.01,W 46 St & 11 Ave,40.763414,-73.996674
+6798.01,34 Ave & 21 St,40.762814,-73.934286
+6801.16,E 61 St & Madison Ave,40.764753,-73.970378
+6804.01,49 St & 25 Ave,40.764496,-73.904632
+6806.06,35 Ave & 10 St,40.763155,-73.939855
+6809.07,W 56 St & 6 Ave,40.763406,-73.977225
+6809.09,W 55 St & 6 Ave,40.763189,-73.978434
+6810.01,92 St & Astoria Blvd,40.763130,-73.877200
+6812.06,30 Ave & 41 St,40.763422,-73.914142
+6814.01,Motorgate,40.763909,-73.947721
+6816.07,8 Ave & W 52 St,40.763707,-73.985162
+6817.15,25 Ave & 85 St,40.763280,-73.884040
+6819.15,31 Ave & 34 St,40.763154,-73.920827
+6822.09,1 Ave & E 68 St,40.765005,-73.958185
+6824.07,W 47 St & 10 Ave,40.762699,-73.993012
+6825.03,77 St & 24 Ave,40.764280,-73.891560
+6827.11,Crescent St & Broadway,40.763359,-73.928647
+6830.02,E 63 St & 3 Ave,40.763954,-73.964600
+6830.04,3 Ave & E 62 St,40.763130,-73.965270
+6836.07,34 Ave & 13 St,40.763875,-73.936485
+6839.04,E 58 St & Madison Ave,40.763026,-73.972095
+6839.15,Central Park S & Grand Army Plaza,40.764555,-73.973473
+6840.02,98 St & 25 Ave,40.764540,-73.871710
+6842.02,46 St & 28 Ave,40.763328,-73.908782
+6847.02,Broadway & W 56 St,40.765265,-73.981923
+6847.05,7 Ave & W 55 St,40.764126,-73.980973
+6848.04,88 St & Astoria Blvd,40.764240,-73.881200
+6850.01,38 St & 30 Ave,40.764175,-73.915840
+6854.05,W 50 St & 9 Ave,40.763605,-73.989180
+6855.02,81 St & 24 Ave,40.764660,-73.888030
+6857.09,31 Ave & 30 St,40.764700,-73.924031
+6860.12,E 65 St & 2 Ave,40.764719,-73.962221
+6865.03,21 St & 31 Dr,40.765900,-73.930819
+6869.06,Butler St & 27 Ave,40.765210,-73.864830
+6869.10,Gillmore St & 27 Ave,40.763990,-73.866900
+6873.01,34 Ave & Vernon Blvd,40.765354,-73.939863
+6876.04,Central Park S & 6 Ave,40.765909,-73.976342
+6877.05,Jackson Mill Rd & 24 Ave,40.766190,-73.875610
+6877.06,25 Ave & 96 St,40.764470,-73.873690
+6879.04,28 Ave & 44 St,40.764089,-73.910651
+6884.03,W 56 St & 8 Ave,40.765959,-73.983135
+6885.01,24 Ave & 87 St,40.765400,-73.882560
+6887.03,35 St & 30 Ave,40.765476,-73.918116
+6889.12,E 72 St & York Ave,40.766638,-73.953483
+6890.01,W 53 St & 10 Ave,40.766697,-73.990617
+6890.06,W 50 St & 10 Ave,40.764734,-73.991944
+6893.10,31 Ave & Crescent St,40.765835,-73.926547
+6896.16,E 68 St & 3 Ave,40.767128,-73.962246
+6901.01,Broadway & 12 St,40.766800,-73.934777
+6904.06,5 Ave & E 63 St,40.766368,-73.971518
+6905.02,100 St & Humphreys St,40.765740,-73.870120
+6907.03,46 St & 25 Ave,40.765753,-73.906760
+6912.01,7 Ave & Central Park South,40.766741,-73.979069
+6913.03,24 Ave & 92 St,40.765890,-73.877890
+6915.02,Steinway St & 28 Ave,40.765625,-73.913670
+6920.05,W 54 St & 9 Ave,40.766040,-73.987370
+6921.04,23 Ave & 83 St,40.766460,-73.886740
+6923.20,31 St & Newtown Ave,40.767549,-73.920933
+6925.09,2 Ave & E 72 St,40.768762,-73.958408
+6926.01,W 52 St & 11 Ave,40.767272,-73.993929
+6927.03,Ditmars Blvd & 76 St,40.768442,-73.893531
+6929.01,23 St & 31 Ave,40.766640,-73.928660
+6932.14,E 67 St & Park Ave,40.767801,-73.965921
+6932.15,E 68 St & Madison Ave,40.769157,-73.967035
+6935.01,Ditmars Blvd & 48 St,40.769219,-73.901001
+6937.07,Vernon Blvd & 10 St,40.767186,-73.937355
+6941.03,97 St & 23 Ave,40.768300,-73.873310
+6943.07,25 Ave & 41 St,40.767666,-73.910963
+6948.10,Broadway & W 58 St,40.766953,-73.981693
+6949.03,91 St & 23 Ave,40.767680,-73.878990
+6951.03,28 Ave & 35 St,40.767100,-73.916986
+6953.08,E 74 St & 1 Ave,40.768974,-73.954823
+6955.01,W 56 St & 10 Ave,40.768254,-73.988639
+6955.05,W 54 St & 11 Ave,40.768333,-73.992573
+6958.06,Crescent St & 30 Ave,40.768692,-73.924957
+6960.12,3 Ave & E 71 St,40.768790,-73.961400
+6964.05,Ditmars Blvd & 73 St,40.768170,-73.896293
+6966.04,31 Ave & 14 St,40.768200,-73.932266
+6969.08,E 66 St & Madison Ave,40.768009,-73.968453
+6970.02,Ditmars Blvd & 102 St,40.768940,-73.868320
+6978.04,Ditmars Blvd & 94 St,40.770200,-73.875870
+6981.16,37 St & 24 Ave,40.770148,-73.912094
+6986.07,Columbus Ave & W 59 St,40.769310,-73.984640
+6989.07,31 St & Astoria Blvd,40.769918,-73.918406
+6991.12,E 75 St & 3 Ave,40.771129,-73.957723
+6994.06,Ditmars Blvd & 79 St,40.768728,-73.890745
+6996.01,30 Ave & 21 St,40.770374,-73.928608
+6998.08,E 72 St & Park Ave,40.771183,-73.964094
+7003.06,Vernon Blvd & 31 Ave,40.769248,-73.935450
+7009.02,Steinway St & 23 Ave,40.771394,-73.907744
+7009.06,43 St & 23 Ave,40.769673,-73.906018
+7014.12,Broadway & W 61 St,40.770030,-73.981968
+7018.01,31 St & Hoyt Ave N,40.771153,-73.917007
+7020.02,E 77 St & 1 Ave,40.770956,-73.953562
+7023.04,W 59 St & 10 Ave,40.770513,-73.988038
+7026.08,Newtown Ave & 23 St,40.771362,-73.924614
+7028.04,3 Ave & E 72 St,40.769943,-73.960607
+7032.02,76 St & 21 Ave,40.770280,-73.893675
+7032.06,Hazen St & 20 Ave,40.772092,-73.895166
+7034.09,30 Ave & 12 St,40.771717,-73.931593
+7039.03,Ditmars Blvd & 43 St,40.771203,-73.903865
+7047.07,35 St & 23 Ave,40.773015,-73.911190
+7049.04,E 82 St & East End Ave,40.772461,-73.946821
+7052.01,W 63 St & Broadway,40.771639,-73.982614
+7057.07,E 78 St & 2 Ave,40.772797,-73.955778
+7059.01,11 Ave & W 59 St,40.771497,-73.990460
+7059.08,West End Ave & W 60 St,40.772370,-73.990050
+7060.02,21 Ave & 80 St,40.770888,-73.889914
+7062.07,18 St & 27 Ave,40.772768,-73.927436
+7066.01,20 Ave & 48 St,40.772899,-73.896849
+7068.07,8 St & Astoria Blvd,40.772600,-73.932663
+7074.01,Steinway St & Ditmars Blvd,40.772717,-73.906127
+7079.06,Central Park W & W 68 St,40.773407,-73.977825
+7082.08,23 Ave & 31 St,40.774233,-73.912749
+7082.14,23 Rd & 31 St,40.773368,-73.913826
+7084.12,E 81 St & York Ave,40.772838,-73.949892
+7092.06,E 77 St & 3 Ave,40.773142,-73.958562
+7098.05,27 Ave & 9 St,40.773982,-73.930913
+7100.07,5 Ave & E 72 St,40.772828,-73.966853
+7111.10,36 St & Ditmars Blvd,40.774306,-73.908335
+7113.08,East End Ave & E 86 St,40.775186,-73.944461
+7116.04,W 67 St & Broadway,40.774925,-73.982666
+7119.04,24 Ave & 29 St,40.772900,-73.916142
+7121.02,E 80 St & 2 Ave,40.773914,-73.954395
+7123.04,W 64 St & Thelonious Monk Circle,40.775160,-73.989187
+7126.01,21 St & Hoyt Ave S,40.774645,-73.923706
+7128.08,E 76 St & Park Ave,40.773763,-73.962221
+7132.08,27 Ave & 3 St,40.774850,-73.934200
+7137.04,Steinway St & 21 Ave,40.774798,-73.903787
+7141.07,Central Park W & W 72 St,40.775794,-73.976206
+7144.02,31 St & Ditmars Blvd,40.776168,-73.910485
+7146.04,E 85 St & York Ave,40.775369,-73.948034
+7149.05,Amsterdam Ave & W 66 St,40.774667,-73.984706
+7152.10,24 Ave & 26 St,40.774591,-73.918544
+7154.10,3 Ave & E 82 St,40.775744,-73.956375
+7159.08,Astoria Park S & Shore Blvd,40.776700,-73.927631
+7161.08,5 Ave & E 78 St,40.776321,-73.964274
+7163.07,20 Ave & 42 St,40.775415,-73.900063
+7165.01,26 Ave & 2 St,40.776844,-73.934634
+7170.04,35 St & 21 Ave,40.776745,-73.906558
+7175.05,Columbus Ave & W 72 St,40.777058,-73.978985
+7178.02,23 Ave & 27 St,40.776165,-73.915318
+7180.02,E 84 St & 1 Ave,40.775655,-73.950686
+7183.03,Riverside Blvd & W 67 St,40.777507,-73.988886
+7186.15,19 St & 24 Ave,40.777455,-73.922540
+7188.10,E 81 St & Park Ave,40.776777,-73.959010
+7188.13,Madison Ave & E 82 St,40.778131,-73.960694
+7196.04,20 Ave & 38 St,40.777112,-73.902382
+7202.07,31 St & 21 Ave,40.778130,-73.908420
+7204.08,E 89 St & York Ave,40.777945,-73.946041
+7207.08,W 70 St & Amsterdam Ave,40.777480,-73.982886
+7210.07,21 St & 23 Ave,40.778557,-73.919046
+7212.05,E 85 St & 3 Ave,40.778012,-73.954071
+7220.01,Steinway St & 19 Ave,40.778089,-73.899558
+7230.10,W 74 St & Columbus Ave,40.778567,-73.977550
+7233.05,Crescent St & Ditmars Blvd,40.778718,-73.914564
+7235.13,E 88 St & 1 Ave,40.778301,-73.948813
+7243.04,E 84 St & Park Ave,40.778627,-73.957721
+7253.04,Central Park W & W 76 St,40.778968,-73.973747
+7256.01,20 Ave & 31 St,40.780013,-73.906676
+7260.09,Amsterdam Ave & W 73 St,40.779668,-73.980930
+7265.10,E 89 St & 3 Ave,40.780628,-73.952167
+7271.01,Shore Blvd & Astoria Park,40.779770,-73.923162
+7281.09,W 76 St & Columbus Ave,40.780184,-73.977285
+7284.01,21 Ave & Crescent St,40.780478,-73.912212
+7286.01,E 91 St & 2 Ave,40.781153,-73.949630
+7286.02,E 93 St & 2 Ave,40.782454,-73.948920
+7286.05,1 Ave & E 94 St,40.781721,-73.945940
+7288.04,Riverside Dr & W 72 St,40.780578,-73.985624
+7291.06,Ditmars Blvd & 19 St,40.781450,-73.918330
+7293.10,E 88 St & Park Ave,40.781411,-73.955959
+7304.08,W 82 St & Central Park W,40.782750,-73.971370
+7311.02,Amsterdam Ave & W 79 St,40.782939,-73.978652
+7311.07,W 78 St & Broadway,40.783400,-73.980931
+7314.03,21 St & 21 Ave,40.782465,-73.914527
+7323.09,5 Ave & E 87 St,40.782323,-73.959875
+7327.01,Wards Meadow Comfort Station,40.782940,-73.930770
+7338.02,2 Ave & E 96 St,40.783964,-73.947167
+7340.06,Riverside Dr & W 78 St,40.784145,-73.983625
+7342.01,21 Ave & Shore Blvd,40.783956,-73.916894
+7344.01,E 94 St & Madison Ave,40.785851,-73.954824
+7344.05,E 91 St & Park Ave,40.783502,-73.955327
+7354.01,Central Park W & W 85 St,40.784760,-73.969862
+7360.10,Amsterdam Ave & W 82 St,40.785247,-73.976673
+7363.03,21 St & 20 Ave,40.783936,-73.912731
+7365.08,E 97 St & 3 Ave,40.785920,-73.948603
+7365.13,E 95 St & 3 Ave,40.784903,-73.950503
+7386.10,2 Ave & E 99 St,40.786259,-73.945526
+7388.10,Riverside Dr & W 82 St,40.787209,-73.981281
+7391.02,20 Ave & Shore Blvd,40.785994,-73.915098
+7393.09,E 97 St & Madison Ave,40.787801,-73.953559
+7407.13,E 102 St & 1 Ave,40.786995,-73.941648
+7409.04,W 84 St & Amsterdam Ave,40.786210,-73.975600
+7414.17,3 Ave & E 100 St,40.787721,-73.947283
+7432.09,W 89 St & Columbus Ave,40.788221,-73.970416
+7436.16,E 103 St & 2 Ave,40.788640,-73.943600
+7443.01,Madison Ave & E 99 St,40.789485,-73.952429
+7443.17,E 98 St & Park Ave,40.788130,-73.952060
+7453.01,Central Park W & W 91 St,40.788665,-73.966801
+7456.03,E 106 St & 1 Ave,40.789253,-73.939562
+7458.03,W 87 St & Amsterdam Ave,40.788390,-73.974700
+7458.09,W 90 St & Amsterdam Ave,40.790180,-73.972890
+7463.09,E 103 St & Lexington Ave,40.790305,-73.947558
+7484.05,W 87 St & West End Ave,40.789622,-73.977570
+7488.24,E 102 St & Park Ave,40.790483,-73.950331
+7502.01,W 92 St & Broadway,40.792100,-73.973900
+7504.18,E 106 St & Lexington Ave,40.791976,-73.945993
+7504.19,3 Ave & E 109 St,40.793380,-73.943290
+7511.19,5 Ave & E 103 St,40.792255,-73.952499
+7514.06,Icahn Stadium Plaza,40.793220,-73.923960
+7520.07,Columbus Ave & W 95 St,40.791956,-73.968087
+7522.02,1 Ave & E 110 St,40.792327,-73.938300
+7524.09,West End Ave & W 94 St,40.794165,-73.974124
+7524.16,Riverside Dr & W 91 St,40.793135,-73.977004
+7528.31,E 106 St & Madison Ave,40.793434,-73.949450
+7538.14,W 100 St & Manhattan Ave,40.795000,-73.964500
+7538.18,Central Park W & W 97 St,40.792495,-73.964171
+7540.02,E 114 St & 1 Ave,40.794566,-73.936254
+7540.05,Pleasant Ave & E 116 St,40.794990,-73.933330
+7541.01,W 95 St & Broadway,40.793770,-73.971888
+7543.15,3 Ave & E 112 St,40.795508,-73.941606
+7563.06,E 116 St & 2 Ave,40.796879,-73.937261
+7567.06,Lexington Ave & E 111 St,40.795412,-73.944123
+7571.01,Sunken Meadow Comfort Station,40.795580,-73.919060
+7577.27,Central Park W & W 103 St,40.795590,-73.961884
+7579.01,Pleasant Ave & E 120 St,40.797477,-73.931185
+7580.01,W 100 St & Broadway,40.797372,-73.970412
+7587.16,W 111 St & 5 Ave,40.797521,-73.948940
+7595.17,Columbus Ave & W 103 St,40.796935,-73.964341
+7596.11,1 Ave & E 118 St,40.797459,-73.934499
+7599.02,E 115 St & Madison Ave,40.798944,-73.944846
+7599.09,E 115 St & Lexington Ave,40.797911,-73.942300
+7602.05,Lenox Ave & W 111 St,40.798786,-73.952300
+7606.01,W 106 St & Central Park W,40.798186,-73.960591
+7610.13,W 104 St & Amsterdam Ave,40.799041,-73.966495
+7611.02,E 118 St & 3 Ave,40.799139,-73.938915
+7613.04,E 134 St & Walnut Ave,40.800425,-73.911034
+7617.07,Central Park North & Adam Clayton Powell Blvd,40.799484,-73.955613
+7618.01,Bronx Shore Comfort Station,40.800460,-73.924040
+7619.05,W 107 St & Columbus Ave,40.799757,-73.962113
+7622.12,2 Ave & E 122 St,40.800672,-73.934900
+7623.13,Riverside Dr & W 104 St,40.801343,-73.971146
+7625.18,E 118 St & Park Ave,40.800538,-73.941995
+7626.02,Willow Ave & E 133 St,40.800933,-73.913863
+7627.10,Lenox Ave & W 115 St,40.801194,-73.950074
+7631.23,Frederick Douglass Blvd & W 112 St,40.801694,-73.957145
+7634.01,W 106 St & Amsterdam Ave,40.800836,-73.966449
+7636.05,E 123 St & Lexington Ave,40.802926,-73.937900
+7639.06,Walnut Ave & E 136 St,40.801657,-73.909513
+7640.04,E 118 St & Madison Ave,40.801487,-73.944251
+7642.04,E 133 St & Cypress Pl,40.802620,-73.917400
+7643.18,Adam Clayton Powell Blvd & W 115 St,40.802535,-73.953242
+7646.04,W 110 St & Amsterdam Ave,40.802692,-73.962950
+7648.16,2 Ave & E 125 St,40.802554,-73.933509
+7650.05,West End Ave & W 107 St,40.802117,-73.968181
+7652.04,Lexington Ave & E 120 St,40.801307,-73.939817
+7654.04,E 138 St & Willow Ave,40.804168,-73.911545
+7655.22,Lenox Ave & W 117 St,40.802557,-73.949078
+7657.03,St Ann's Ave & Bruckner Blvd,40.803399,-73.919763
+7658.13,Frederick Douglass Blvd & W 115 St,40.803865,-73.955931
+7662.13,Lexington Ave & E 127 St,40.805726,-73.936322
+7667.04,Madison Ave & E 120 St,40.802950,-73.942954
+7669.10,E 138 St & Cypress Ave,40.805559,-73.914718
+7670.09,Adam Clayton Powell Blvd & W 118 St,40.804372,-73.951475
+7680.03,Cathedral Pkwy & Broadway,40.804213,-73.966991
+7682.01,Park Ave & E 124 St,40.804556,-73.939686
+7685.14,Mt Morris Park W & W 120 St,40.804038,-73.945925
+7687.05,E 135 St & St Ann's Ave,40.805089,-73.918889
+7688.12,Frederick Douglass Blvd & W 117 St,40.805159,-73.954692
+7691.05,Willis Ave & Bruckner Blvd,40.805701,-73.925177
+7692.11,W 116 St & Amsterdam Ave,40.806758,-73.960708
+7696.07,E 128 St & 3 Ave,40.805631,-73.934077
+7701.21,5 Ave & W 126 St,40.807220,-73.941800
+7703.14,E 141 St & Jackson Ave,40.806896,-73.911837
+7704.04,Adam Clayton Powell Blvd & W 123 St,40.807832,-73.949373
+7707.08,Brook Ave & E 138 St,40.807408,-73.919240
+7712.04,Alexander Ave & E 134 St,40.807466,-73.927107
+7712.06,Lincoln Ave & E 134 St,40.808484,-73.928803
+7713.01,W 113 St & Broadway,40.805973,-73.964928
+7713.11,W 116 St & Broadway,40.808200,-73.964100
+7716.19,Lexington Ave & E 128 St,40.806414,-73.936085
+7719.13,Southern Blvd & E 142 St,40.807347,-73.908098
+7720.03,Lenox Ave & W 126 St,40.808442,-73.945209
+7722.06,E 141 St & St Ann's Ave,40.808633,-73.916124
+7723.01,St Nicholas Ave & Manhattan Ave,40.809725,-73.953149
+7726.02,Willis Ave & E 137 St,40.808384,-73.923604
+7727.07,Amsterdam Ave & W 119 St,40.808625,-73.959621
+7735.05,5 Ave & W 131 St,40.810140,-73.939730
+7735.23,E 128 St & Madison Ave,40.807560,-73.939182
+7737.06,St Mary's St & Jackson Ave,40.808891,-73.910810
+7738.04,Adam Clayton Powell Blvd & W 126 St,40.809495,-73.947765
+7740.08,Brook Ave & E 141 St,40.809619,-73.917875
+7741.01,Morningside Ave & W 123 St,40.810000,-73.955151
+7741.04,Morningside Dr & Amsterdam Ave,40.810285,-73.957365
+7744.06,Lincoln Ave & E 138 St,40.810893,-73.927311
+7745.07,W 120 St & Claremont Ave,40.810949,-73.963400
+7748.02,E 132 St & Madison Ave,40.810224,-73.937195
+7751.05,Wales Ave & E 147 St,40.811314,-73.907729
+7753.13,Lenox Ave & W 130 St,40.810792,-73.943068
+7755.03,St Ann's Ave & E 144 St,40.811112,-73.914932
+7756.10,St Nicholas Ave & W 126 St,40.811432,-73.951878
+7759.08,Willis Ave & E 141 St,40.810930,-73.921606
+7767.06,Southern Blvd & Ave St John,40.812769,-73.901583
+7769.06,5 Ave & E 135 St,40.812191,-73.937838
+7774.02,Adam Clayton Powell Blvd & W 130 St,40.812346,-73.946168
+7777.02,E 144 St & Brook Ave,40.811675,-73.917037
+7781.10,E 142 St & 3 Ave,40.812735,-73.923697
+7783.18,Broadway & W 122 St,40.812056,-73.961255
+7788.13,Southern Blvd & E 149 St,40.811892,-73.904192
+7790.04,Lenox Ave & W 133 St,40.812960,-73.941878
+7793.02,E 149 St & Eagle Ave,40.814046,-73.911860
+7795.09,Frederick Douglass Blvd & W 129 St,40.812551,-73.949229
+7798.02,Willis Ave & E 143 St,40.812299,-73.920370
+7800.03,Amsterdam Ave & W 125 St,40.813358,-73.956461
+7803.02,E 138 St & Park Ave,40.812636,-73.929250
+7803.08,E 138 St & Grand Concourse,40.813224,-73.930605
+7807.04,Beck St & Leggett Ave,40.815077,-73.899939
+7809.13,E 138 St & 5 Ave,40.814490,-73.936153
+7812.01,E 149 St & Jackson Ave,40.813135,-73.909235
+7814.01,Adam Clayton Powell Blvd & W 132 St,40.813539,-73.945210
+7816.14,Brook Ave & E 148 St,40.814383,-73.915368
+7818.17,W 129 St & Convent Ave,40.814394,-73.953247
+7820.05,Hunts Point Ave & Bryant Ave,40.813991,-73.885500
+7821.01,Morris Ave & E 142 St,40.814469,-73.924963
+7823.03,Broadway & Moylan Pl,40.814326,-73.959026
+7830.03,Prospect Ave & E 151 St,40.814232,-73.903927
+7832.04,W 135 St & Lenox Terrace Pl,40.813619,-73.939336
+7835.10,St Ann's Ave & Westchester Ave,40.815887,-73.911918
+7837.30,St Nicholas Ave & W 134 St,40.816234,-73.948222
+7840.05,Courtlandt Ave & E 149 St,40.816402,-73.919549
+7840.11,E 147 St & Bergen Ave,40.814673,-73.918390
+7842.16,Amsterdam Ave & W 131 St,40.816355,-73.954295
+7844.05,Barry St & Tiffany St,40.816126,-73.891559
+7845.06,Grand Concourse & E 144 St,40.816576,-73.927987
+7849.10,Longwood Ave & Southern Blvd,40.816343,-73.896447
+7851.04,5 Ave & W 139 St,40.815484,-73.935856
+7853.01,Westchester Ave & Jackson Ave,40.816124,-73.908116
+7855.03,Adam Clayton Powell Blvd & W 138 St,40.816960,-73.942296
+7858.02,Bergen Ave & E 152 St,40.817166,-73.914737
+7860.08,Convent Ave & W 135 St,40.818215,-73.950988
+7863.03,E 149 St & Morris Ave,40.817340,-73.922962
+7865.09,Broadway & W 131 St,40.817555,-73.957163
+7867.04,Southern Blvd & Tiffany St,40.818185,-73.894143
+7868.05,Gerard Ave & E 146 St,40.817755,-73.929650
+7870.02,Prospect Ave & Longwood Ave,40.818990,-73.902020
+7872.03,Lenox Ave & W 140 St,40.817245,-73.938787
+7876.07,Frederick Douglass Blvd & W 139 St,40.819006,-73.944769
+7879.01,Melrose Ave & E 150 St,40.816827,-73.917338
+7881.09,Old Broadway & W 133 St,40.818212,-73.955277
+7883.06,Lafayette Ave & Hunts Point Ave,40.816567,-73.888161
+7883.10,Seneca Ave & Irvine St,40.818850,-73.888210
+7884.04,E 149 St & Park Ave,40.818154,-73.925294
+7886.02,12 Ave & W 125 St,40.818299,-73.960405
+7888.10,Dawson St & Intervale Ave,40.819999,-73.897263
+7891.06,Westchester Ave & E 156 St,40.817802,-73.905203
+7893.05,Adam Clayton Powell Blvd & W 141 St,40.819241,-73.941057
+7896.11,E 156 St & Brook Ave,40.819823,-73.912411
+7898.03,St Nicholas Ave & W 137 St,40.818477,-73.947568
+7901.04,Morris Ave & E 153 St,40.820036,-73.921411
+7903.02,Broadway & W 133 St,40.819034,-73.956156
+7905.05,Garrison Ave & Manida St,40.818743,-73.890247
+7909.07,Westchester Ave & Longwood Ave,40.819701,-73.901311
+7910.01,Lenox Ave & W 144 St,40.819783,-73.936521
+7910.10,Lenox Ave & W 146 St,40.821111,-73.935971
+7913.15,Cauldwell Ave & E 158 St,40.819890,-73.908351
+7915.11,Edgecombe Ave & W 141 St,40.820681,-73.945144
+7918.12,Melrose Ave & E 154 St,40.819609,-73.916071
+7920.05,Amsterdam Ave & W 136 St,40.819746,-73.951819
+7922.01,Faile St & Garrison Ave,40.820578,-73.888271
+7925.04,W 133 St & 12 Ave,40.820003,-73.959089
+7927.08,E 163 St & Tiffany St,40.821075,-73.895069
+7931.05,E 160 St & Tinton Ave,40.820302,-73.903944
+7932.10,W 144 St & Adam Clayton Powell Blvd,40.820877,-73.939249
+7935.07,Brook Ave & E 157 St,40.820713,-73.911759
+7937.15,St Nicholas Terrace & Convent Ave,40.821294,-73.947868
+7940.02,E 155 St & Courtlandt Ave,40.820570,-73.917579
+7940.04,E 156 St & Courtlandt Ave,40.821239,-73.917330
+7942.07,Broadway & W 138 St,40.821820,-73.953530
+7942.21,Riverside Dr & W 138 St,40.823168,-73.955857
+7945.03,Walton Ave & E 151 St,40.820909,-73.927538
+7945.07,Walton Ave & E 153 St,40.822351,-73.926907
+7948.10,Intervale Ave & Westchester Ave,40.821967,-73.896752
+7952.02,Cauldwell Ave & E 161 St,40.821880,-73.907521
+7954.12,Frederick Douglass Blvd & W 145 St,40.823061,-73.941928
+7957.11,E 158 St & Melrose Ave,40.822215,-73.914688
+7959.18,Hamilton Pl & W 140 St,40.822756,-73.951346
+7962.01,Concourse Village West & E 156 St,40.823162,-73.923267
+7966.02,E 165 St & Fox St,40.823940,-73.894025
+7967.04,River Ave & E 151 St,40.822217,-73.928939
+7970.05,E 163 St & Union Ave,40.822545,-73.901824
+7971.07,W 147 St & Adam Clayton Powell Blvd,40.822810,-73.937413
+7974.01,3 Ave & E 163 St,40.823872,-73.908699
+7976.08,Edgecombe Ave & W 145 St,40.823498,-73.943860
+7979.17,E 161 St & Park Ave,40.824811,-73.916407
+7981.16,Broadway & W 142 St,40.824686,-73.951947
+7981.27,W 140 St & Riverside Dr,40.824013,-73.954743
+7983.02,Longfellow Ave & Aldus St,40.823194,-73.887629
+7983.04,Longfellow Ave & E 165 St,40.825322,-73.887729
+7984.04,Grand Concourse & E 156 St,40.823429,-73.924689
+7987.14,Rogers Pl & E 165 St,40.823884,-73.897403
+7991.01,Tinton Ave & E 165 St,40.824796,-73.902420
+7992.04,Bradhurst Ave & W 148 St,40.825125,-73.941616
+7995.04,Washington Ave & E 163 St,40.824000,-73.910890
+7997.08,W 145 St & Amsterdam Ave,40.825244,-73.947257
+8000.02,Concourse Village East & E 158 St,40.823732,-73.919379
+8004.03,Westchester Ave & Southern Blvd,40.824956,-73.891677
+8005.03,E 157 St & River Ave,40.825737,-73.927311
+8005.08,River Ave & E 153 St,40.824410,-73.928180
+8008.03,Prospect Ave & E 167 St,40.826303,-73.898751
+8009.05,Adam Clayton Powell Blvd & W 151 St,40.825289,-73.936232
+8012.04,3 Ave & Franklin Ave,40.826960,-73.907451
+8013.07,St Nicholas Ave & W 150 St,40.827212,-73.942722
+8016.07,Park Ave & E 162 St,40.825716,-73.915585
+8018.04,Riverside Dr & W 145 St,40.827305,-73.951989
+8018.09,W 146 St & Broadway,40.826969,-73.949738
+8020.01,Home St & Westchester Ave,40.827629,-73.886659
+8021.11,Grand Concourse & E 161 St,40.827134,-73.922736
+8024.05,E 169 St & Fox St,40.827184,-73.893721
+8025.01,E 153 St & E 157 St,40.826677,-73.929327
+8029.28,Macombs Pl & W 152 St,40.826406,-73.937948
+8033.09,W 148 St & Amsterdam Ave,40.827075,-73.945909
+8036.05,Morris Ave & E 163 St,40.827230,-73.917656
+8040.03,E 167 St & Bryant Ave,40.826706,-73.888719
+8041.07,E 161 St & River Ave,40.827883,-73.927111
+8044.09,Intervale Ave & Kelly St,40.827301,-73.896372
+8048.01,E 167 St & Franklin Ave,40.828950,-73.905210
+8048.04,Boston Rd & E 167 St,40.828199,-73.903719
+8049.05,Edgecombe Ave & W 150 St,40.826881,-73.941427
+8049.10,Convent Ave & W 151 St,40.828310,-73.942924
+8052.01,Webster Ave & E 166 St,40.828975,-73.911259
+8052.02,E 165 St & Clay Ave,40.828090,-73.912880
+8054.04,Riverside Dr & W 148 St,40.829114,-73.950426
+8057.02,Grand Concourse & E 164 St,40.829608,-73.921461
+8060.01,Freeman St & Southern Blvd,40.830051,-73.892103
+8061.01,Jerome Ave & Anderson Ave,40.830179,-73.928747
+8064.03,Union Ave & E 169 St,40.829950,-73.898802
+8065.13,W 155 St & Frederick Douglass Blvd,40.829230,-73.936996
+8068.01,Washington Ave & E 167 St,40.829896,-73.907618
+8069.01,Amsterdam Ave & W 152 St,40.829523,-73.944279
+8072.06,Sherman Ave & E 166 St,40.831305,-73.917448
+8076.08,West Farms Rd & Boone Ave,40.830128,-73.886302
+8077.07,Gerard Ave & E 164 St,40.830262,-73.923391
+8080.01,Freeman St & Reverend James A Polite Ave,40.830529,-73.894717
+8081.01,Jerome Ave & Ogden Ave,40.829797,-73.931015
+8084.03,Fulton Ave & E 168 St,40.830471,-73.904556
+8085.05,St Nicholas Ave & W 155 St,40.830663,-73.941323
+8085.09,St Nicholas Ave & W 157 St,40.832314,-73.941020
+8085.13,Harlem River Dr & W 155 St,40.830476,-73.939929
+8088.01,E 167 St & Clay Ave,40.830940,-73.911250
+8089.05,Broadway & W 153 St,40.831327,-73.946665
+8092.06,Grand Concourse & E 166 St,40.831960,-73.919560
+8095.06,Hoe Ave & Jennings St,40.832171,-73.889686
+8096.02,Jerome Ave & E 164 St,40.831444,-73.926226
+8096.03,Anderson Ave & W 164 St,40.832057,-73.927421
+8099.04,Prospect Ave & Jennings St,40.831762,-73.896853
+8100.01,Frederick Douglass Blvd & Harlem River Dr,40.830702,-73.936371
+8103.05,3 Ave & E 169 St,40.832678,-73.905158
+8104.10,Amsterdam Ave & W 156 St,40.832081,-73.942386
+8107.10,Morris Ave & McClellan St,40.831584,-73.914900
+8108.02,Riverside Dr & W 153 St,40.832164,-73.949702
+8110.04,Boone Ave & E 172 St,40.832649,-73.885272
+8111.04,Gerard Ave & E 165 St,40.831730,-73.922394
+8111.07,River Ave & McClellan St,40.834060,-73.922430
+8114.02,Louis Nine Blvd & Intervale Ave,40.831998,-73.892686
+8115.01,Ogden Ave & W 164 St,40.832812,-73.929372
+8118.02,Franklin Ave & E 169 St,40.831710,-73.902080
+8119.05,W 159 St & Edgecombe Ave,40.833303,-73.939326
+8122.04,E 169 St & Webster Ave,40.834015,-73.908863
+8123.06,Broadway & W 157 St,40.834027,-73.945108
+8126.07,Grand Concourse & E 167 St,40.834263,-73.917641
+8129.02,Southern Blvd & E 172 St,40.834124,-73.889550
+8130.02,E 165 St & Jerome Ave,40.832630,-73.925101
+8133.08,Boston Rd & Prospect Ave,40.833246,-73.896599
+8137.06,3 Ave & E 170 St,40.834857,-73.903743
+8138.07,W 160 St & St Nicholas Ave,40.834468,-73.939865
+8141.05,College Ave & E 169 St,40.835123,-73.911968
+8142.03,Riverside Dr E & W 155 St,40.834098,-73.948350
+8144.09,E 174 St & Longfellow Ave,40.836274,-73.884308
+8145.03,Gerard Ave & McClellan St,40.833909,-73.921120
+8149.09,Ogden Ave & W 165 St,40.834457,-73.928381
+8152.03,Fulton Ave & St Paul's Pl,40.835450,-73.901530
+8153.10,W 163 St & Edgecombe Ave,40.835798,-73.937496
+8156.01,E 170 St & Clay Ave,40.837213,-73.908345
+8156.03,E 170 St & Webster Ave,40.836179,-73.907301
+8157.06,Broadway & W 160 St,40.835775,-73.943400
+8160.03,Sheridan Ave & E 168 St,40.835334,-73.915400
+8163.05,Southern Blvd & E 174 St,40.836733,-73.887931
+8167.02,Wilkins Ave & Crotona Park E,40.835302,-73.895133
+8167.04,Charlotte St & Boston Rd,40.835877,-73.893143
+8171.06,E 171 St & 3 Ave,40.837119,-73.902185
+8172.07,Amsterdam Ave & W 162 St,40.836180,-73.939789
+8175.06,College Ave & E 170 St,40.837576,-73.910489
+8176.01,W 160 St & Riverside Dr,40.837190,-73.946600
+8179.03,Walton Ave & E 168 St,40.836490,-73.918316
+8182.02,Crotona Park East & E 173 St,40.837037,-73.890413
+8183.02,University Ave & W 168 St,40.838706,-73.927034
+8183.08,Nelson Ave & 167 St,40.836706,-73.926089
+8186.01,Fulton Ave & E 172 St,40.839229,-73.899047
+8187.04,Edgecombe Ave & W 167 St,40.838191,-73.936085
+8190.03,E 171 St & Webster Ave,40.838379,-73.905838
+8191.01,Broadway & W 165 St,40.839137,-73.941409
+8194.06,Grand Concourse & E 171 St,40.839549,-73.913004
+8194.07,E 170 St & Sheridan Ave,40.838315,-73.912604
+8196.02,Southern Blvd & E 175 St,40.839335,-73.886445
+8198.05,Shakespeare Ave & W 169 St,40.839312,-73.922423
+8205.05,3 Ave & E 172 St,40.839586,-73.900277
+8206.17,Amsterdam Ave & W 167 St,40.839443,-73.937044
+8209.01,Morris Ave & E 171 St,40.838990,-73.910900
+8210.01,W 163 St & Riverside Dr,40.839278,-73.945446
+8212.01,Boston Rd & West Farms Rd,40.839980,-73.880600
+8213.01,Plaza Dr & W 170 St,40.840484,-73.917946
+8216.02,Waterloo Pl & Crotona Park East,40.839194,-73.888587
+8218.04,Ogden Ave & Merriam Ave,40.839142,-73.925961
+8225.05,Clay Ave & Claremont Pkwy,40.839990,-73.905490
+8226.05,W 165 St & Fort Washington Ave,40.840040,-73.942939
+8226.06,Broadway & W 168 St,40.840896,-73.939721
+8226.07,W 168 St & Ft Washington Ave,40.842102,-73.942240
+8229.04,Sheridan Ave & E 172 St,40.840494,-73.911479
+8233.01,Inwood Ave & W 170 St,40.840536,-73.919228
+8236.01,Crotona Park North & Prospect Ave,40.841092,-73.892317
+8241.07,3 Ave & E 174 St,40.842240,-73.898500
+8242.04,Amsterdam Ave & W 172 St,40.842173,-73.935111
+8245.03,Mount Eden Pkwy & Eastburn Ave,40.842675,-73.908544
+8248.05,Boston Rd & E 178 St,40.840960,-73.879230
+8249.10,Walton Ave & E 171 St,40.840683,-73.915073
+8252.03,Crotona Pkwy & Elsmere Pl,40.841880,-73.885500
+8254.01,W 170 St & University Ave,40.842070,-73.926075
+8257.03,Crotona Ave & Crotona Park N,40.842340,-73.894090
+8262.07,W 171 St & St Nicholas Ave,40.842941,-73.938631
+8265.09,Grand Concourse & E Mount Eden Ave,40.843010,-73.911720
+8268.08,E 179 St & Daly Ave,40.843350,-73.882470
+8269.01,Goble Pl & Macombs Rd,40.844075,-73.917256
+8272.05,Fairmount Pl & Prospect Ave,40.843099,-73.889927
+8272.08,E 176 St & Clinton Ave,40.843110,-73.891490
+8277.03,Washington Ave & E 174 St,40.843079,-73.900216
+8278.05,Amsterdam Ave & W 175 St,40.844044,-73.933651
+8281.06,Clay Ave & E 173 St,40.843264,-73.904867
+8284.01,Bronx Park S & Bryant Ave,40.844370,-73.877960
+8285.09,E 174 St & Walton Ave,40.844811,-73.912042
+8285.11,Featherbed Ln & Jerome Ave,40.845505,-73.914311
+8288.11,E 179 St & Southern Blvd,40.844670,-73.885070
+8290.01,Nelson Ave & W 172 St,40.843965,-73.920999
+8293.12,Arthur Ave & E Tremont Ave,40.846160,-73.893220
+8299.03,Wadsworth Ave & W 175 St,40.846052,-73.937648
+8303.06,Grand Concourse & E 175 St,40.846276,-73.909313
+8306.03,Vyse Ave & E 181 St,40.844630,-73.879880
+8307.05,Macombs Rd & Featherbed Ln,40.845520,-73.917220
+8315.03,3 Ave & E Tremont Ave,40.846490,-73.896160
+8316.02,Audubon Ave & W 179 St,40.847305,-73.933291
+8319.01,Anthony Ave & E 175 St,40.846465,-73.903869
+8320.01,Fort Washington Ave & W 173 St,40.845220,-73.940493
+8323.05,Townsend Ave & E 175 St,40.847410,-73.911359
+8325.08,Southern Blvd & E 180 St,40.846050,-73.884260
+8325.12,Crotona Pkwy & Bronx Park S,40.847840,-73.883000
+8327.15,Featherbed Ln & Nelson Ave,40.846011,-73.919637
+8330.05,Crotona Ave & E 179 St,40.846660,-73.889910
+8335.02,Park Ave & E Tremont Ave,40.847310,-73.899810
+8336.02,Wadsworth Ave & W 179 St,40.848467,-73.936064
+8340.01,Grand Concourse & E 176 St,40.847610,-73.907450
+8344.04,Macombs Rd & W 175 St,40.848177,-73.916082
+8344.09,University Ave & Macombs Rd,40.849640,-73.916121
+8346.06,E 180 St & Prospect Ave,40.846960,-73.886630
+8348.02,Popham Ave & W 174 St,40.847746,-73.922079
+8351.06,E 178 St & Monterey Ave,40.847490,-73.894640
+8353.02,Amsterdam Ave & W 180 St,40.847396,-73.931205
+8353.09,Amsterdam Ave & W 183 St,40.849250,-73.930220
+8356.02,E Tremont Ave & E 176 St,40.847798,-73.901883
+8356.04,Anthony Ave & E Tremont Ave,40.848793,-73.903178
+8358.03,W 180 St & Ft Washington Ave,40.849972,-73.938423
+8358.10,Cabrini Blvd & W 177 St,40.848282,-73.941343
+8362.02,Walton Ave & E 176 St,40.848330,-73.909710
+8362.09,Jerome Ave & W 177 St,40.850121,-73.910765
+8366.06,W 176 St & Montgomery Ave,40.849629,-73.919205
+8366.07,University Ave & Brandt Pl,40.848354,-73.918389
+8369.08,Hughes Ave & Oak Tree Pl,40.850790,-73.889450
+8374.02,Park Ave & E 179 St,40.850140,-73.898180
+8379.06,Echo Pl & Grand Concourse,40.849955,-73.905943
+8381.04,W 181 St & Riverside Dr,40.851680,-73.941860
+8384.03,W Tremont Ave & Grand Ave,40.850036,-73.912785
+8384.04,University Ave & Morton Pl,40.851182,-73.914651
+8387.03,Crotona Ave & E 183 St,40.851570,-73.884750
+8392.02,E 180 St & Monterey Ave,40.850250,-73.893010
+8394.15,Amsterdam Ave & W 186 St,40.851113,-73.928808
+8397.02,E Burnside Ave & Ryer Ave,40.850535,-73.901318
+8399.06,Fort Washington Ave & W 183 St,40.852252,-73.937854
+8403.02,E Tremont Ave & Jerome Ave,40.851747,-73.908964
+8407.03,W Tremont Ave & Montgomery Ave,40.851788,-73.916418
+8410.10,E 182 St & Belmont Ave,40.850890,-73.887930
+8415.01,E 181 St & Bathgate Ave,40.851980,-73.894380
+8416.07,Broadway & W 185 St,40.852538,-73.934410
+8416.10,W 186 St & St Nicholas Ave,40.852253,-73.931308
+8427.05,Southern Blvd & E 187 St,40.853500,-73.881770
+8428.04,W Tremont Ave & Matthewson Rd,40.853827,-73.920765
+8428.05,Sedgwick Ave & W Tremont Ave,40.853045,-73.918306
+8430.03,Arthur Ave & E 183 St,40.853070,-73.889530
+8432.11,Amsterdam Ave & W 189 St,40.853188,-73.927158
+8435.04,Valentine Ave & E 181 St,40.854124,-73.899322
+8441.01,Morris Ave & E Burnside Ave,40.853220,-73.905460
+8441.05,Davidson Ave & W Burnside Ave,40.853646,-73.908731
+8447.07,Crescent Ave & Belmont Ave,40.853910,-73.886600
+8451.07,E 182 St & Park Ave,40.854550,-73.895070
+8453.14,W 190 St & St Nicholas Ave,40.854788,-73.929513
+8456.05,Grand Concourse & E 181 St,40.854660,-73.901500
+8458.03,Pinehurst Ave & W 187 St,40.855331,-73.937878
+8462.09,University Ave & W Burnside Ave,40.855010,-73.910751
+8465.01,Sedgwick Ave & W Burnside Ave,40.854947,-73.916661
+8467.03,E 184 St & 3 Ave,40.854720,-73.890220
+8469.05,Audubon Ave & W 192 St,40.855890,-73.927082
+8472.06,Valentine Ave & E 183 St,40.856987,-73.898237
+8472.08,Webster Ave & Ford St,40.855560,-73.896150
+8474.02,W 190 St & Broadway,40.856487,-73.932970
+8478.11,Jerome Ave & E 181 St,40.855653,-73.905528
+8483.02,Andrews Ave S & W 179 St,40.855156,-73.912780
+8485.01,E 188 St & Hughes Ave,40.856100,-73.886250
+8489.06,E 187 St & 3 Ave,40.857240,-73.890900
+8491.07,Audubon Ave & Fort George Ave,40.857158,-73.927174
+8494.01,E 182 St & Morris Ave,40.856708,-73.902653
+8494.07,E 182 St & Grand Concourse,40.855910,-73.900510
+8496.01,Fort Washington Ave & W 190 St,40.856906,-73.935662
+8500.01,Grand Ave & W 181 St,40.856302,-73.907302
+8502.04,Crotona Ave & E Fordham Rd,40.857900,-73.881470
+8505.08,E 189 St & Bathgate Ave,40.858590,-73.888210
+8507.02,Dyckman St & 10 Ave,40.858904,-73.923094
+8510.02,Tiebout Ave & E 184 St,40.858498,-73.896370
+8511.08,Broadway & W 192 St,40.857994,-73.932173
+8514.05,Walton Ave & E 183 St,40.858472,-73.902660
+8520.01,Andrew Ave N & Hall of Fame Tce,40.858340,-73.910080
+8526.03,3 Ave & E 189 St,40.859850,-73.891350
+8528.05,Nagle Ave & Ellwood St,40.860120,-73.928489
+8531.05,Grand Concourse & E 184 St,40.859410,-73.898500
+8532.03,Margaret Corbin Plz & Ft Washington Ave,40.859166,-73.933872
+8535.01,Buchanan Pl & Grand Ave,40.858340,-73.906260
+8535.09,Aqueduct Ave & North St,40.860479,-73.905717
+8539.02,Sedgwick Ave & Hall of Fame Terrace,40.859532,-73.913303
+8541.04,E 191 St & Bathgate Ave,40.860100,-73.886600
+8543.01,10 Ave & W 202 St,40.861282,-73.921418
+8546.06,Tiebout Ave & E Fordham Rd,40.861915,-73.894831
+8547.04,Broadway & Ellwood St,40.862058,-73.929719
+8550.01,Jerome Ave & W 184 St,40.860814,-73.902541
+8555.05,Loring Pl North & W 183 St,40.860424,-73.909336
+8558.01,Southern Blvd & Xavier Way,40.861490,-73.881030
+8559.04,9 Ave & W 204 St,40.861699,-73.918557
+8563.06,Nagle Ave & Thayer St,40.861382,-73.925591
+8566.05,E 188 St & Creston Ave,40.861669,-73.898589
+8571.02,Grand Ave & W Fordham Rd,40.862880,-73.903160
+8575.02,Cedar Ave & W Fordham Rd,40.861560,-73.912190
+8579.03,W 204 St & Nagle Ave,40.863211,-73.920827
+8579.05,Academy St & Nagle Ave,40.862562,-73.922661
+8579.09,10 Ave & W 204 St,40.862638,-73.920060
+8582.09,E Fordham Rd & Webster Ave,40.861748,-73.891050
+8582.10,Bainbridge Ave & E 193 St,40.864155,-73.892453
+8583.02,Sherman Ave & Thayer St,40.863124,-73.926994
+8586.09,Jerome Ave & W Fordham Rd,40.862940,-73.901080
+8590.01,W Fordham Rd & Loring Pl N,40.862950,-73.907410
+8597.01,Decatur Ave & E 197 St,40.865570,-73.888070
+8601.04,Grand Concourse & E 192 St,40.864480,-73.895220
+8605.06,Aqueduct Ave & W 190 St,40.864921,-73.902424
+8613.09,10 Ave & W 207 St,40.864632,-73.918598
+8615.01,Bainbridge Ave & E 196 St,40.866480,-73.890420
+8616.06,Riverside Dr & Broadway,40.865364,-73.927910
+8619.02,Jerome Ave & W 193 St,40.866590,-73.897940
+8624.01,Webb Ave & W 190 St,40.866005,-73.904255
+8631.03,Decatur Ave & Oliver Pl,40.867000,-73.885776
+8632.07,W 204 St & Vermilyea Ave,40.866141,-73.922648
+8635.08,Grand Concourse & E 196 St,40.867670,-73.892860
+8636.04,Dyckman St & Henshaw St,40.867357,-73.929360
+8639.01,W 192 St & University Ave,40.866899,-73.901942
+8643.01,Bailey Ave & Sedgwick Ave,40.865710,-73.908570
+8646.02,Botanical Sq & Webster Ave,40.868140,-73.881450
+8647.10,W 211 St & 10 Ave,40.867094,-73.917295
+8649.03,Bainbridge Ave & E 198 St,40.868487,-73.888456
+8650.11,Seaman Ave & Beak St,40.867505,-73.926363
+8653.09,Jerome Ave & W 195 St,40.868740,-73.896570
+8655.02,Dyckman St & Staff St,40.868846,-73.931537
+8664.06,Decatur Ave & Bedford Park Blvd,40.868130,-73.884120
+8665.02,Seaman Ave & Isham St,40.869899,-73.920763
+8665.09,Isham St & Broadway,40.867880,-73.919685
+8667.01,Grand Concourse & E 197 St,40.869450,-73.891480
+8672.05,Eames Pl & Claflin Ave,40.869200,-73.901210
+8676.01,Bailey Ave & W 193 St,40.870690,-73.906780
+8679.03,10 Ave & W 215 St,40.869325,-73.915198
+8682.06,Bainbridge Ave & Bedford Park Blvd,40.870020,-73.885650
+8692.04,Sedgwick Ave & W 195 St,40.870490,-73.902870
+8696.05,9 Ave & W 219 St,40.871094,-73.911503
+8699.01,Marion Ave & Mosholu Pkwy,40.870496,-73.881876
+8703.05,Grand Concourse & E 199 St,40.871420,-73.888390
+8707.01,Goulden Ave & W 197 St,40.871560,-73.897140
+8707.04,Strong St & University Ave,40.871190,-73.899180
+8711.02,W 225 St & Exterior St,40.873265,-73.906646
+8715.01,Broadway & W 220 St,40.872412,-73.912807
+8715.06,W 218 St & Broadway,40.871390,-73.914318
+8717.07,E 201 St & Briggs Ave,40.872070,-73.884590
+8720.02,Jerome Ave & E 198 St,40.871445,-73.892896
+8732.04,W 218 St & Indian Rd,40.873055,-73.918372
+8734.02,Jerome Ave & Bedford Park Blvd E,40.873070,-73.889710
+8734.04,Grand Concourse & E 203 St,40.873820,-73.886610
+8738.01,Goulden Ave & Bedford Park Blvd,40.873870,-73.895330
+8741.01,Bailey Ave & W 229 St,40.874490,-73.904670
+8745.01,Marble Hill Ave & W 225 St,40.874710,-73.910990
+8748.02,E Mosholu Pkwy & E 204 St,40.874070,-73.883365
+8752.01,Bedford Park Blvd & Paul Ave,40.874440,-73.891860
+8756.03,Claflin Ave & Reservoir Ave,40.873980,-73.899430
+8756.07,Sedgwick Ave & W 231 St,40.875120,-73.901260
+8766.03,Grand Concourse & E 205 St,40.875531,-73.886386
+8772.06,Kingsbridge Terrace & W 230 St,40.875550,-73.902120
+8776.02,Marble Hill Ave & W 227 St,40.876550,-73.909410
+8778.01,E Mosholu Pkwy & Van Cortlandt Ave E,40.876560,-73.883660
+8782.01,Paul Ave & W 205 St,40.877040,-73.889430
+8786.01,Giles Pl & Fort Independence St,40.878690,-73.898620
+8790.08,Verveelen Pl & Broadway,40.878260,-73.905080
+8795.01,Jerome Ave & E Mosholu Pkwy S,40.879350,-73.885340
+8795.03,Grand Concourse & E Mosholu Pkwy S,40.877964,-73.884755
+8799.01,Goulden Ave & W 205 St,40.878120,-73.891920
+8802.05,W 233 St & Albany Crescent,40.879790,-73.901640
+8806.01,W 230 St & Marble Hill Ave,40.878070,-73.907960
+8811.01,Paul Ave & Mosholu Pkwy,40.880294,-73.886065
+8815.01,Sedgwick Ave & Giles Pl,40.881110,-73.896500
+8819.05,Naples Terrace & Godwin Terrace,40.879950,-73.905360
+8828.02,Sedgwick Ave & Hillman Ave,40.882240,-73.891360
+8831.03,Bailey Ave & W 234 St,40.880660,-73.900760
+8835.05,Irwin Ave & W 232 St,40.882270,-73.908090
+8841.03,W Mosholu Pkwy S & Sedgwick Ave,40.882260,-73.887020
+8849.03,Broadway & W 234 St,40.881850,-73.902910
+8859.03,Van Cortlandt Park S & Dickinson Ave,40.884350,-73.887810
+8862.02,Bailey Ave & W 238 St,40.884170,-73.897930
+8866.01,Tibbett Ave & W 234 St,40.883240,-73.905870
+8876.04,Van Cortlandt Park S & Gouverneur Ave,40.884920,-73.890840
+8879.02,Broadway & Van Cortlandt Park S,40.886300,-73.899700
+8879.03,Broadway & W 238 St,40.885240,-73.900770
+8897.05,W 238 St & Tibbett Ave,40.886020,-73.902320
+HB201,12 St & Sinatra Dr N,40.750604,-74.024020
+HB202,14 St Ferry - 14 St & Shipyard Ln,40.752961,-74.024353
+HB203,Bloomfield St & 15 St,40.754530,-74.026580
+HB401,Southwest Park - Jackson St & Observer Hwy,40.737551,-74.041664
+HB501,Columbus Park - Clinton St & 9 St,40.748161,-74.032453
+HB502,11 St & Washington St,40.749985,-74.027150
+HB506,Grand St & 14 St,40.754090,-74.031600
+HB603,8 St & Washington St,40.745984,-74.028199
+HB608,2 St & Park Ave,40.739153,-74.033082
+HB609,River St & 1 St,40.737215,-74.028865
+HB610,Adams St & 12 St,40.751889,-74.033292
+JC002,Paulus Hook,40.714145,-74.033552
+JC003,City Hall,40.717732,-74.043845
+JC006,Warren St,40.721124,-74.038051
+JC008,Newport Pkwy,40.728745,-74.032108
+JC013,Marin Light Rail,40.714584,-74.042817
+JC014,Columbus Drive,40.718355,-74.038914
+JC023,Brunswick St,40.724176,-74.050656
+JC032,Newark Ave,40.721525,-74.046305
+JC035,Van Vorst Park,40.718489,-74.047727
+JC038,Essex Light Rail,40.712774,-74.036486
+JC052,Liberty Light Rail,40.711242,-74.055701
+JC065,Dey St,40.737711,-74.066921
+JC072,Morris Canal,40.712419,-74.038526
+JC099,Montgomery St,40.719420,-74.050990
+JC102,Grand St,40.715178,-74.037683
+JC104,Harborside,40.719252,-74.034234
+JC110,JC Medical Center,40.715391,-74.049692
+JC116,Exchange Pl,40.716366,-74.034344
