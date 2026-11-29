@@ -1,0 +1,6 @@
+issue,action,rows_affected,justification
+Non-public system/test trips,Removed,327,Do not represent public bike-sharing demand.
+New Jersey trips,Retained and flagged,159,Preserve valid trips and allow geographical filtering.
+Missing start station IDs,Retained and flagged,564,Avoid unnecessary loss of trip information.
+Name-only end stations,Recovered and flagged,347,Exact station names matched one distinct standardized ID.
+Unresolved missing end station IDs,Retained and flagged,3688,Avoid assigning incorrect station identifiers.

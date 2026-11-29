@@ -1,0 +1,9 @@
+Metric,Before,After,Reduction
+Total trips,2124000,2123673,327
+System/test trips,327,0,327
+Jersey City trips,83,83,0
+Hoboken trips,76,76,0
+New Jersey trips,159,159,0
+Missing start IDs,564,564,0
+Missing end IDs,4035,3688,347
+Name-only end stations,347,0,347
