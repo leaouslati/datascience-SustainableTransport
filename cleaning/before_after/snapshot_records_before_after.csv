@@ -1,0 +1,10 @@
+Metric,Before,After
+Total station records,110836,110836
+Total snapshots,44,44
+Duplicate station IDs within snapshots,0,0
+Negative availability counts,0,0
+Missing scooter availability values,3448,3448
+Missing scooter unavailability values,3448,3448
+Records with invalid converted report timestamp,1760,1760
+Records flagged as stale,0,2162
+Records removed,0,0

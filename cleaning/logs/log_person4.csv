@@ -1,0 +1,18 @@
+issue,action,rows_affected,justification
+Missing region IDs,Replace missing values with Unknown,12,Preserve station records without inventing region IDs.
+Duplicate station IDs,Checked for duplicates; no removal required,0,All station IDs are unique.
+Invalid geographic coordinates,Validated latitude and longitude,0,No invalid geographic coordinates were found.
+Coordinates outside service area,Checked approximate service area boundaries,0,All coordinates are within the screening boundaries.
+Negative station capacity,Checked for negative capacity values,0,No negative capacity values were found.
+Zero station capacity,Retained records and added zero_capacity_flag,25,Station inactivity is possible but not confirmed.
+Missing values in num_scooters_available,Preserved missing values,3448,Optional scooter field outside project scope.
+Missing values in num_scooters_unavailable,Preserved missing values,3448,Optional scooter field outside project scope.
+Duplicate station IDs within snapshots,Checked duplicates; no removal required,0,Each station ID appears only once per snapshot.
+Negative availability counts,Validated numerical count fields,0,Availability counts must be non-negative.
+Negative embedded vehicle counts,Validated nested vehicle type counts,0,Embedded availability counts must be non-negative.
+Invalid last_reported timestamp,Flagged records and set converted timestamp to NaT,1760,Timestamp 86400 corresponds to January 1970.
+Stale station reports,Flagged reports older than 30 minutes,2162,Preserve observations while identifying outdated reports.
+UTC timestamps,Converted timestamps to America/New_York,110836,Support analysis using local New York time.
+Identical snapshot contents,Retained all snapshots,0,Separate collection times represent separate observations.
+Different station identifier formats,Matched standardized trip IDs against short_name,2117,The internal GBFS station_id does not match trip IDs.
+Unmatched trip station IDs,Retained and documented unmatched identifiers,66,Historical and current datasets cover different periods.
