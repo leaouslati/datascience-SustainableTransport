@@ -26,18 +26,6 @@ FROM v_station_demand
 ORDER BY total_activity DESC, station_id ASC
 LIMIT 10;
 
--- 8- This query shows the departure stations in January 2025 ranked by the number of distinct destinations --
--- to identify the most connected stations within the bike-share network. --
-
-SELECT s.station_id,
-       s.station_name,
-       COUNT(DISTINCT t.end_station_id) AS destination_diversity
-FROM trip t
-JOIN station s ON s.station_id = t.start_station_id
-WHERE t.start_station_id IS NOT NULL
-  AND t.end_station_id IS NOT NULL
-GROUP BY s.station_id, s.station_name
-ORDER BY destination_diversity DESC, s.station_id ASC;
 
 -- 5- This query shows the average trip duration in minutes
 -- for each departure station in January 2025, identifying
@@ -50,6 +38,7 @@ SELECT s.station_id,
 FROM trip t
 JOIN station s ON s.station_id = t.start_station_id
 GROUP BY s.station_id, s.station_name
+HAVING COUNT(*) >= 100
 ORDER BY avg_duration_min DESC, s.station_id ASC;
 
 
@@ -75,6 +64,20 @@ SELECT station_id,
        ) AS weekend_rank
 FROM weekend_activity
 ORDER BY weekend_rank ASC, station_id ASC;
+
+-- 8- This query shows the departure stations in January 2025 ranked by the number of distinct destinations --
+-- to identify the most connected stations within the bike-share network. --
+
+SELECT s.station_id,
+       s.station_name,
+       COUNT(DISTINCT t.end_station_id) AS destination_diversity
+FROM trip t
+JOIN station s ON s.station_id = t.start_station_id
+WHERE t.start_station_id IS NOT NULL
+  AND t.end_station_id IS NOT NULL
+GROUP BY s.station_id, s.station_name
+ORDER BY destination_diversity DESC, s.station_id ASC
+LIMIT 10;
 
 
 -- 9- This query identifies the ten least-used active
