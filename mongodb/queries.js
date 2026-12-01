@@ -153,3 +153,99 @@ db.station_status.aggregate([
 ]).forEach(printjson);
 
 
+
+
+// Q6 - Shows the top 10 stations with the highest average number of disabled bikes.
+
+db.station_status.aggregate([
+  {
+    $match: {
+      valid_report_flag: true,
+      is_installed: 1
+    }
+  },
+  {
+    $group: {
+      _id: "$station_id",
+      reports: { $sum: 1 },
+      avg_disabled_bikes: { $avg: "$num_bikes_disabled" }
+    }
+  },
+  {
+    $lookup: {
+      from: "station_information",
+      localField: "_id",
+      foreignField: "station_id",
+      as: "station"
+    }
+  },
+  { $unwind: "$station" },
+  {
+    $project: {
+      _id: 0,
+      station_id: "$_id",
+      short_name: "$station.short_name",
+      name: "$station.name",
+      reports: 1,
+      avg_disabled_bikes: {
+        $round: ["$avg_disabled_bikes", 2]
+      }
+    }
+  },
+  { $sort: { avg_disabled_bikes: -1, station_id: 1 } },
+  { $limit: 10 }
+]).forEach(printjson);
+
+
+// Q7 - Shows the 10 stations with the highest docking capacity.
+
+db.station_information.find(
+  { capacity: { $gt: 0 } },
+  {
+    _id: 0,
+    station_id: 1,
+    short_name: 1,
+    name: 1,
+    capacity: 1
+  }
+)
+.sort({ capacity: -1 })
+.limit(10)
+.forEach(printjson);
+
+
+// Q8 - Shows the 10 stations with the longest reporting delays.
+
+db.station_status.aggregate([
+  { $match: { stale_report_flag: true } },
+  {
+    $group: {
+      _id: "$station_id",
+      stale_reports: { $sum: 1 },
+      max_delay_minutes: { $max: "$report_age_minutes" }
+    }
+  },
+  {
+    $lookup: {
+      from: "station_information",
+      localField: "_id",
+      foreignField: "station_id",
+      as: "station"
+    }
+  },
+  { $unwind: "$station" },
+  {
+    $project: {
+      _id: 0,
+      station_id: "$_id",
+      name: "$station.name",
+      stale_reports: 1,
+      max_delay_minutes: {
+        $round: ["$max_delay_minutes", 2]
+      }
+    }
+  },
+  { $sort: { max_delay_minutes: -1, station_id: 1 } },
+  { $limit: 10 }
+]).forEach(printjson);
+
