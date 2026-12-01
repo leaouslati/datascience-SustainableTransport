@@ -1,4 +1,3 @@
-
 # MongoDB Document Schema
 
 ## 1. Overview
@@ -12,7 +11,7 @@ The proposed database design consists of two collections:
 | station_information | station_information_clean.csv | 2,519 |
 | station_status | station_status_clean.json | 110,836 |
 
-The collections are connected through the GBFS station_id field, forming a one-to-many relationship.
+The collections are connected through the GBFS `station_id` field, forming a one-to-many relationship.
 
 ## 2. Station Information Collection
 
@@ -85,8 +84,8 @@ The cleaned dataset contains 44 snapshots covering 2,519 stations, resulting in 
 | snapshot_file | String | Source snapshot filename |
 | snapshot_time | String | Original snapshot timestamp |
 | feed_last_updated | Long | Original feed update Unix timestamp |
-| num_scooters_available | Int or Null | Available scooters |
-| num_scooters_unavailable | Int or Null | Unavailable scooters |
+| num_scooters_available | Number or Null | Available scooters |
+| num_scooters_unavailable | Number or Null | Unavailable scooters |
 | feed_updated_utc | Date | Feed update time in UTC |
 | feed_updated_ny | String | Feed update time in New York |
 | invalid_report_flag | Boolean | Indicates an invalid reporting timestamp |
@@ -127,8 +126,8 @@ The following example uses values from the cleaned station status dataset. UTC t
     "snapshot_file": "station_status_20261128_221630.json",
     "snapshot_time": "2026-11-28T22:16:30.000",
     "feed_last_updated": 1795904109,
-    "num_scooters_available": 0,
-    "num_scooters_unavailable": 0,
+    "num_scooters_available": 0.0,
+    "num_scooters_unavailable": 0.0,
     "feed_updated_utc": {
         "$date": "2026-11-28T22:15:09.000Z"
     },
@@ -147,6 +146,12 @@ The following example uses values from the cleaned station status dataset. UTC t
     "snapshot_time_ny": "2026-11-28T17:16:30-0500"
 }
 ```
+
+### Important Note About Vehicle Availability
+
+The `num_bikes_available`, `num_ebikes_available` and `vehicle_types_available` fields are retained as separate source measurements.
+
+Their values may differ slightly in some records. Therefore, they should not be assumed to reconcile exactly. Queries should use `num_ebikes_available` for electric-bike availability and `vehicle_types_available` when analyzing availability by vehicle type.
 
 ## 4. Embedding vs. Referencing
 
@@ -221,18 +226,22 @@ The relationship is logical and is not automatically enforced as a foreign key b
 
 ## 6. Data Types and Data Quality
 
-The following rules are proposed for the import implementation:
+The following rules are applied during the import implementation:
 
 - Station IDs and short names are stored as strings to preserve their original identifiers.
 - Latitude and longitude are stored as numeric values.
-- UTC timestamps are converted to BSON Date values to support time-based queries.
+- UTC timestamps (`feed_updated_utc`, `last_reported_utc` and `snapshot_time_utc`) are converted to BSON Date values to support time-based queries.
 - Original Unix timestamps are preserved.
+- New York timestamp fields are retained as strings.
 - Missing scooter counts and invalid reporting timestamps remain null rather than being replaced with zero.
+- Scooter counts are stored as numeric values because the cleaned data contains decimal values as well as nulls.
 - Data quality flags are preserved to support filtering and reliability analysis.
 - Each station status document represents one station at one snapshot time.
 - MongoDB generates an ObjectId for each document unless explicitly supplied.
 
-The expected logical identifier for station information is station_id, while the combination of station_id and snapshot_time_utc identifies a station status observation.
+The expected logical identifier for station information is `station_id`, while the combination of `station_id` and `snapshot_time_utc` identifies a station status observation.
+
+Unique indexes will be created on these identifiers to prevent duplicate station records and duplicate station observations.
 
 ## 7. Design Justification
 
@@ -242,6 +251,6 @@ This design supports analytical queries involving bicycle availability, docking 
 
 MongoDB complements PostgreSQL by providing a flexible document-oriented structure for nested and time-dependent GBFS data.
 
-The GBFS station_id connects the two MongoDB collections, while short_name supports integration with standardized trip station identifiers.
+The GBFS `station_id` connects the two MongoDB collections, while `short_name` supports integration with standardized trip station identifiers.
 
 The January 2025 trip data and November 2026 availability snapshots represent different observation periods and should not be treated as simultaneous measurements.
