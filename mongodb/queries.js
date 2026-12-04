@@ -153,9 +153,118 @@ db.station_status.aggregate([
 ]).forEach(printjson);
 
 
+// Q4 - Identifies the ten stations with the highest percentage of full reports,
+// showing locations that frequently have no available docking spaces and may
+// experience capacity problems.
+
+db.station_status.aggregate([
+  {
+    $match: {
+      valid_report_flag: true,
+      is_installed: 1,
+      is_returning: 1,
+      num_docks_available: { $gte: 0 }
+    }
+  },
+  {
+    $group: {
+      _id: "$station_id",
+      total_reports: { $sum: 1 },
+      full_reports: {
+        $sum: {
+          $cond: [
+            { $eq: ["$num_docks_available", 0] },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  { $match: { full_reports: { $gt: 0 } } },
+  {
+    $lookup: {
+      from: "station_information",
+      localField: "_id",
+      foreignField: "station_id",
+      as: "station"
+    }
+  },
+  { $unwind: "$station" },
+  {
+    $project: {
+      _id: 0,
+      station_id: "$_id",
+      station_name: "$station.name",
+      capacity: "$station.capacity",
+      total_reports: 1,
+      full_reports: 1,
+      full_percentage: {
+        $round: [
+          {
+            $multiply: [
+              { $divide: ["$full_reports", "$total_reports"] },
+              100
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  { $sort: { full_percentage: -1, total_reports: -1, station_id: 1 } },
+  { $limit: 10 }
+]).forEach(printjson);
+
+// Q5 - Calculates the average number of available bikes and docks for each
+// hour of the day using New York local time, showing how station availability
+// changes throughout the observation period.
+
+db.station_status.aggregate([
+  {
+    $match: {
+      valid_report_flag: true,
+      is_installed: 1,
+      num_bikes_available: { $gte: 0 },
+      num_docks_available: { $gte: 0 }
+    }
+  },
+  {
+    $addFields: {
+      hour: {
+        $hour: {
+          date: "$snapshot_time_utc",
+          timezone: "America/New_York"
+        }
+      }
+    }
+  },
+  {
+    $group: {
+      _id: "$hour",
+      avg_bikes_available: { $avg: "$num_bikes_available" },
+      avg_docks_available: { $avg: "$num_docks_available" },
+      total_reports: { $sum: 1 }
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      hour: "$_id",
+      avg_bikes_available: {
+        $round: ["$avg_bikes_available", 2]
+      },
+      avg_docks_available: {
+        $round: ["$avg_docks_available", 2]
+      },
+      total_reports: 1
+    }
+  },
+  { $sort: { hour: 1 } }
+]).forEach(printjson);
 
 
-// Q6 - Shows the top 10 stations with the highest average number of disabled bikes.
+// Q6 - Shows the top 10 stations (with at least 30 valid reports) with the highest average number of disabled bikes.
 
 db.station_status.aggregate([
   {
@@ -171,6 +280,7 @@ db.station_status.aggregate([
       avg_disabled_bikes: { $avg: "$num_bikes_disabled" }
     }
   },
+  { $match: { reports: { $gte: 30 } } },
   {
     $lookup: {
       from: "station_information",
@@ -186,6 +296,7 @@ db.station_status.aggregate([
       station_id: "$_id",
       short_name: "$station.short_name",
       name: "$station.name",
+      capacity: "$station.capacity",
       reports: 1,
       avg_disabled_bikes: {
         $round: ["$avg_disabled_bikes", 2]
@@ -213,11 +324,17 @@ db.station_information.find(
 .limit(10)
 .forEach(printjson);
 
-
-// Q8 - Shows the 10 stations with the longest reporting delays.
+// Q8 - Identifies the ten stations with the longest reporting delays,
+// showing the number of stale reports and the maximum delay in minutes and days.
 
 db.station_status.aggregate([
-  { $match: { stale_report_flag: true } },
+  {
+    $match: {
+      stale_report_flag: true,
+      is_installed: 1,
+      report_age_minutes: { $type: "number" }
+    }
+  },
   {
     $group: {
       _id: "$station_id",
@@ -242,12 +359,12 @@ db.station_status.aggregate([
       stale_reports: 1,
       max_delay_minutes: {
         $round: ["$max_delay_minutes", 2]
+      },
+      max_delay_days: {
+        $round: [{ $divide: ["$max_delay_minutes", 1440] }, 1]
       }
     }
   },
   { $sort: { max_delay_minutes: -1, station_id: 1 } },
   { $limit: 10 }
 ]).forEach(printjson);
-
-
-
