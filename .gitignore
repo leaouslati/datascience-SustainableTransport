@@ -5,3 +5,5 @@ data/clean/trips/*
 !data/clean/trips/.gitkeep
 *.zip
 __pycache__/
+data/clean/snapshots/*
+!data/clean/snapshots/.gitkeep
