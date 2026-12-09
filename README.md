@@ -45,7 +45,7 @@ sql/                           schema.sql, calendar.sql, load.sql, views.sql, qu
 mongodb/                       schema.md, import/import_mongo.py, queries.js, index_analysis.md
 integration/                   integration.py, station_integrated.csv, top10_candidates.csv, sql_nosql_comparison.md
 powerbi/                       citibike_dashboard.pbix, dax_measures.md
-report/                        report.pdf, slides.pdf, integration_results.md, MongoDB write-up
+report/                        report.pdf, slides.pdf
 ```
 
 ---
@@ -70,7 +70,7 @@ These files are too big for a normal Git workflow, so they are shared in one Goo
 |---|---|---|
 | `trips_clean.csv` | `data/clean/trips/trips_clean.csv` | Step 5 (PostgreSQL). Lets you skip steps 2 and 3. |
 | `202501-citibike-tripdata_1.csv`, `_2.csv`, `_3.csv` | `data/raw/citibike_january_2025/` | Step 3 (rebuilding the cleaned trips). Same files as the official download below. |
-| `station_status_clean.json` | `data/clean/snapshots/` | Step 6 (MongoDB). Too large for Git, download it from the Drive folder. |
+| `station_status_clean.json` | `data/clean/snapshots/` | Step 6 (MongoDB). Not stored in Git (about 97 MB), download it from the Drive folder. |
 
 Official source of the raw trips: https://s3.amazonaws.com/tripdata/202501-citibike-tripdata.zip (Citi Bike system data page: https://citibikenyc.com/system-data).
 
@@ -102,7 +102,7 @@ python -m pip install -r requirements.txt
 
 Fastest route: from the Google Drive folder in section 2, download `trips_clean.csv` into `data/clean/trips/` and `station_status_clean.json` into `data/clean/snapshots/`, then **go straight to Step 4**.
 
-Full route: download the official zip (link in section 2), unzip it, and put the three `202501-citibike-tripdata_*.csv` files in `data/raw/citibike_january_2025/` (create the folder if it does not exist).
+Full route: download the official zip (link in section 2), unzip it, and put the three `202501-citibike-tripdata_*.csv` files in `data/raw/citibike_january_2025/` (the folder already exists in the repository).
 
 ### Step 3. Clean the trips (full route only)
 
@@ -111,6 +111,7 @@ The cleaning is done by three scripts in `cleaning/scripts/`. Each has one funct
 Create a file or notebook next to the `cleaning/scripts/` folder (or run this in Python from the project root):
 
 ```python
+import os
 import sys
 import pandas as pd
 sys.path.insert(0, "cleaning/scripts")
@@ -129,7 +130,8 @@ df = step1_time.clean(df);     print(len(df))   # 2,124,000
 df = step2_ids.clean(df);      print(len(df))   # 2,124,000
 df = step3_stations.clean(df); print(len(df))   # 2,123,673
 
-df.to_csv("data/clean/trips/trips_clean.csv", index=False)   
+os.makedirs("data/clean/trips", exist_ok=True)
+df.to_csv("data/clean/trips/trips_clean.csv", index=False)
 ```
 
 The same steps are in the Colab notebooks `01a`, `01b` and `01c` (instructions for each are in `cleaning/notebooks/notebooks_README.md`). `01c` runs steps 1 and 2 first, so it needs `step1_time.py` and `step2_ids.py` next to it.
@@ -242,7 +244,7 @@ The trip and station data come from our PostgreSQL database (`citibike` on `loca
 - Scooter fields are empty in the status feed and are out of project scope.
 
 
-## 8. References
+## 7. References
 
 - Citi Bike System Data: https://citibikenyc.com/system-data
 - GBFS specification: https://github.com/MobilityData/gbfs
